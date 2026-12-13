@@ -1,18 +1,40 @@
 {
   "name": "@codavaio/payment-icons-vue",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Vue 3 component for Codava payment-method icons.",
   "type": "module",
   "license": "MIT",
   "author": "Codava (https://codava.io)",
   "homepage": "https://github.com/codavaio/payment-icons#readme",
-  "repository": { "type": "git", "url": "git+https://github.com/codavaio/payment-icons.git", "directory": "packages/vue" },
-  "keywords": ["vue", "icons", "payment-icons", "yemen", "arabic"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codavaio/payment-icons.git",
+    "directory": "packages/vue"
+  },
+  "keywords": [
+    "vue",
+    "icons",
+    "payment-icons",
+    "yemen",
+    "arabic"
+  ],
   "sideEffects": false,
   "main": "./index.js",
   "types": "./index.d.ts",
-  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
-  "files": ["index.js", "index.d.ts"],
-  "dependencies": { "@codavaio/payment-icons": "^1.0.0" },
-  "peerDependencies": { "vue": "^3.3.0" }
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "dependencies": {
+    "@codavaio/payment-icons": "^1.0.0"
+  },
+  "peerDependencies": {
+    "vue": "^3.3.0"
+  }
 }
