@@ -155,7 +155,6 @@ function snippets(icon) {
     ['HTML', `<img src="${url64}" srcset="${url128} 2x" alt="${alt}" width="48" height="48" style="object-fit:contain">`],
     ['Vue', `<PaymentIcon name="${icon.slug}" :size="48" />`],
     ['React', `<PaymentIcon name="${icon.slug}" size={48} />`],
-    ['Blade', `<x-payment-icon name="${icon.slug}" :size="48" />`],
   ];
 }
 

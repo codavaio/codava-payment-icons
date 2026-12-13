@@ -50,8 +50,8 @@ function structuredData({ icons, version, cdn }) {
       {
         '@type': 'SoftwareSourceCode', '@id': `${REPO_URL}#code`, name: t('title', 'en'), alternateName: t('title', 'ar'),
         description: t('faqWhatA', 'en'), codeRepository: REPO_URL, url: SITE_URL, version,
-        license: 'https://opensource.org/licenses/MIT', programmingLanguage: ['JavaScript', 'TypeScript', 'PHP'],
-        runtimePlatform: ['Node.js', 'Browser', 'Vue', 'React', 'Laravel'], author: { '@id': org['@id'] },
+        license: 'https://opensource.org/licenses/MIT', programmingLanguage: ['JavaScript', 'TypeScript'],
+        runtimePlatform: ['Node.js', 'Browser', 'Vue', 'React'], author: { '@id': org['@id'] },
         sameAs: [NPM_URL],
       },
       {
@@ -149,7 +149,6 @@ function llmsTxt({ icons, taxonomy, version, cdn, full }) {
     '- npm: `npm install @codavaio/codava-payment-icons` (`iconUrl`, `getIcon`, `searchIcons`, typed `PaymentIconName`)',
     '- Vue 3: `npm install @codavaio/codava-payment-icons-vue` (`<PaymentIcon name="jaib" />`)',
     '- React: `npm install @codavaio/codava-payment-icons-react` (`<PaymentIcon name="jaib" />`)',
-    '- Laravel: `composer require codavaio/payment-icons` (`<x-payment-icon name="jaib" />`)',
     '',
     '## Docs',
     '',

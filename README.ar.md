@@ -71,23 +71,6 @@ searchIcons('كريمي', { region: 'yemen' });
 
 <div dir="rtl">
 
-### Laravel
-
-</div>
-
-```sh
-composer require codavaio/payment-icons
-```
-
-```blade
-<x-payment-icon name="floosak" :size="40" />
-```
-
-<div dir="rtl">
-
-النص البديل `alt` يتبع لغة التطبيق `app()->getLocale()`. لاستضافة الأيقونات على CDN خاص بك انشر
-ملف الإعداد عبر `php artisan vendor:publish --tag=payment-icons-config` وعدّل `base_url`.
-
 ### التنزيل
 
 كل [إصدار على GitHub](https://github.com/codavaio/codava-payment-icons/releases) يحتوي ملف ZIP بكل الصيغ
@@ -97,7 +80,7 @@ composer require codavaio/payment-icons
 
 **كيف أضيف شعارات البنوك والمحافظ اليمنية إلى صفحة الدفع؟**
 استخدم وسم `<img>` يشير إلى jsDelivr (انظر أعلاه)، أو ثبّت الحزمة
-`@codavaio/codava-payment-icons` واستدعِ `iconUrl('jaib')`. مكونات Vue وReact وLaravel تتولى
+`@codavaio/codava-payment-icons` واستدعِ `iconUrl('jaib')`. مكونا Vue وReact يتوليان
 المقاس والنص البديل والأسماء العربية والإنجليزية.
 
 **هل تعمل مع pnpm وYarn؟**

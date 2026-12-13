@@ -88,21 +88,6 @@ import { PaymentIcon, PaymentIconsProvider } from '@codavaio/codava-payment-icon
 </PaymentIconsProvider>
 ```
 
-### Laravel
-
-```sh
-composer require codavaio/payment-icons
-```
-
-```blade
-<x-payment-icon name="floosak" :size="40" />
-<img src="{{ payment_icon_url('visa', format: 'svg') }}" alt="Visa">
-```
-
-The `alt` text follows `app()->getLocale()`. Publish the config with
-`php artisan vendor:publish --tag=payment-icons-config` to point `base_url` at your
-own CDN or at `public/vendor/payment-icons`.
-
 ### Download
 
 Every [GitHub release](https://github.com/codavaio/codava-payment-icons/releases) has a ZIP
@@ -113,7 +98,7 @@ names) and an SVG sprite.
 
 **How do I add Yemeni bank and wallet logos to a checkout page?**
 Use an `<img>` that points at jsDelivr (see above), or install
-`@codavaio/codava-payment-icons` and call `iconUrl('jaib')`. Vue, React and Laravel
+`@codavaio/codava-payment-icons` and call `iconUrl('jaib')`. The Vue and React
 components handle size, `alt` text and Arabic/English names for you.
 
 **Does it work with pnpm and Yarn?**

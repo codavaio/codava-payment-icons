@@ -52,8 +52,7 @@ Commit `packages/laravel/resources/catalog.json` when it changes; CI checks it i
 1. `node scripts/set-version.mjs 1.1.0`, then `npm install` and `npm run build`.
 2. Add a `## 1.1.0` section to `CHANGELOG.md`.
 3. Commit, tag `v1.1.0` and push the tag. The release workflow publishes the npm packages and
-   creates the GitHub release; jsDelivr serves the icons from the npm package, and Packagist
-   updates from the tag.
+   creates the GitHub release; jsDelivr serves the icons from the npm package.
 
 The release workflow runs in the `release` environment and needs the secret `NPM_TOKEN`.
 

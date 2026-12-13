@@ -23,7 +23,7 @@ First public release.
 - 152 icons: 118 Yemeni, 21 international, 13 generic payment methods.
 - WebP and PNG at 32 to 512 px, SVG for 31 icons with a true vector source, and an SVG sprite.
 - Arabic and English names, source and rights information for every icon in `catalog.json` and `catalog.csv`.
-- Packages: `@codavaio/codava-payment-icons`, `@codavaio/codava-payment-icons-vue`, `@codavaio/codava-payment-icons-react`, and `codavaio/payment-icons` for Laravel.
+- Packages: `@codavaio/codava-payment-icons`, `@codavaio/codava-payment-icons-vue`, `@codavaio/codava-payment-icons-react`.
 - File paths drop the `payment-icons/v1/` prefix used by the internal 1.0 pack. Slugs are unchanged.
 - Icons are served from jsDelivr: `https://cdn.jsdelivr.net/npm/@codavaio/codava-payment-icons@1/icons/…`.
 - `mada` and `wasil` are not included until an official source with clear terms is available.
