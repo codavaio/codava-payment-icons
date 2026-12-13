@@ -51,6 +51,13 @@ npm install @codavaio/codava-payment-icons-vue    # مكون Vue 3
 npm install @codavaio/codava-payment-icons-react  # مكون React
 ```
 
+<div dir="rtl">
+
+تعمل الحزم أيضًا مع pnpm وYarn لأنها منشورة على سجل npm: استبدل `npm install` بـ `pnpm add`
+أو `yarn add` في كل الأوامر (أو `bun add` مع Bun).
+
+</div>
+
 ```js
 import { iconUrl, searchIcons } from '@codavaio/codava-payment-icons';
 
@@ -92,6 +99,10 @@ composer require codavaio/payment-icons
 استخدم وسم `<img>` يشير إلى jsDelivr (انظر أعلاه)، أو ثبّت الحزمة
 `@codavaio/codava-payment-icons` واستدعِ `iconUrl('jaib')`. مكونات Vue وReact وLaravel تتولى
 المقاس والنص البديل والأسماء العربية والإنجليزية.
+
+**هل تعمل مع pnpm وYarn؟**
+نعم. الحزم منشورة على سجل npm، فيعمل الأمران `pnpm add @codavaio/codava-payment-icons`
+و`yarn add @codavaio/codava-payment-icons`، وكذلك Bun. وحزمتا Vue وReact تثبّتان الحزمة الأساسية تلقائيًا.
 
 **ما طرق الدفع اليمنية المتوفرة؟**
 البنوك وتطبيقاتها، والمحافظ الإلكترونية مثل جيب وفلوسك وجوالي وون كاش والكريمي جوال، وشبكات

@@ -11,6 +11,8 @@ payment-method icons for Yemen and the Arab region with Arabic and English names
 npm install @codavaio/codava-payment-icons-vue
 ```
 
+With pnpm: `pnpm add @codavaio/codava-payment-icons-vue`. With Yarn: `yarn add @codavaio/codava-payment-icons-vue`. With Bun: `bun add @codavaio/codava-payment-icons-vue`.
+
 ## Use
 
 ```js

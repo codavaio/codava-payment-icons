@@ -103,7 +103,11 @@ dialog::backdrop { background: rgb(6 18 41 / 55%); }
 .install-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
 .install .code { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
 .install pre { margin: 0; align-self: stretch; padding: 10px 12px; background: #f5f7fb; border: 1px solid var(--line); border-radius: 8px; font-size: 12.5px; line-height: 1.6; overflow-x: auto; text-align: left; }
-.install .code .copy { order: -1; min-height: 26px; padding: 0 8px; font-size: 11px; }
+.install .code-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; align-self: stretch; }
+.install .code-bar .copy { min-height: 26px; padding: 0 8px; font-size: 11px; margin-inline-start: auto; }
+.pm { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--card); direction: ltr; }
+.pm button { font: inherit; font-size: 11px; min-height: 26px; padding: 0 9px; border: 0; background: transparent; color: var(--muted); cursor: pointer; }
+.pm button[aria-pressed="true"] { background: var(--navy); color: #fff; }
 .faq { max-width: 860px; margin: 0 auto; padding: 32px max(16px, 3vw) 40px; }
 .faq h2 { font-size: 22px; margin: 0 0 16px; }
 .faq details { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; margin-bottom: 10px; }

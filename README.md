@@ -42,6 +42,9 @@ every slug on the [icon site](https://codavaio.github.io/codava-payment-icons/) 
 npm install @codavaio/codava-payment-icons
 ```
 
+pnpm and Yarn work too, because the packages come from the npm registry: replace
+`npm install` with `pnpm add` or `yarn add` in every command on this page (`bun add` for Bun).
+
 ```js
 import { iconUrl, iconSources, getIcon, searchIcons } from '@codavaio/codava-payment-icons';
 
@@ -112,6 +115,11 @@ names) and an SVG sprite.
 Use an `<img>` that points at jsDelivr (see above), or install
 `@codavaio/codava-payment-icons` and call `iconUrl('jaib')`. Vue, React and Laravel
 components handle size, `alt` text and Arabic/English names for you.
+
+**Does it work with pnpm and Yarn?**
+Yes. The packages are published to the npm registry, so `pnpm add @codavaio/codava-payment-icons`
+and `yarn add @codavaio/codava-payment-icons` work, and so does Bun. The Vue and React packages
+install the core package for you.
 
 **Which Yemeni payment methods are included?**
 Banks and their apps, e-wallets such as Jaib, Floosak, Jawali, ONE Cash and Kuraimi Jawal, remittance networks, payment gateways and switches, plus Visa, Mastercard and

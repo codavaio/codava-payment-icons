@@ -12,6 +12,8 @@ methods. Every icon has an Arabic and English name and the same 512 × 512 canva
 npm install @codavaio/codava-payment-icons
 ```
 
+With pnpm: `pnpm add @codavaio/codava-payment-icons`. With Yarn: `yarn add @codavaio/codava-payment-icons`. With Bun: `bun add @codavaio/codava-payment-icons`.
+
 ## Use
 
 ```js

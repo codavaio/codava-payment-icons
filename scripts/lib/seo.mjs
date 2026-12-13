@@ -7,7 +7,7 @@ export const SITE_URL = 'https://codavaio.github.io/codava-payment-icons/';
 export const REPO_URL = 'https://github.com/codavaio/codava-payment-icons';
 const NPM_URL = 'https://www.npmjs.com/package/@codavaio/codava-payment-icons';
 const DEFAULT_LOCALE = 'ar';
-const FAQ_KEYS = ['What', 'Formats', 'Use', 'License', 'Request', 'Source'];
+const FAQ_KEYS = ['What', 'Formats', 'Use', 'PackageManagers', 'License', 'Request', 'Source'];
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const iconFile = (icon, format, size = 512) => (size === 512 ? `${icon.path}.${format}` : `${icon.path}-${size}.${format}`);

@@ -10,6 +10,7 @@ const state = {
   region: '',
   category: '',
   bg: localStorage.getItem('pi-bg') ?? 'checker',
+  pm: localStorage.getItem('pi-pm') ?? 'npm',
 };
 let catalog;
 
@@ -57,9 +58,17 @@ function applyLocale() {
   for (const node of document.querySelectorAll('[data-i18n-label]')) node.setAttribute('aria-label', t(node.dataset.i18nLabel));
   $('#stats').textContent = t('stats', { count: catalog.icons.length, version: catalog.version });
   for (const box of document.querySelectorAll('.install .code')) {
-    box.querySelector('.copy')?.remove();
-    box.append(copyButton(box.querySelector('pre').textContent));
+    box.querySelector('.code-bar')?.remove();
+    const pre = box.querySelector('pre');
+    const bar = el('div', { class: 'code-bar' });
+    if (box.dataset.package) {
+      bar.append(el('div', { class: 'pm', role: 'group', 'aria-label': t('packageManager') },
+        Object.keys(INSTALL).map((pm) => el('button', { type: 'button', 'data-pm': pm, 'aria-pressed': String(pm === state.pm), text: pm, onclick: () => setPm(pm) }))));
+    }
+    bar.append(copyButton(() => pre.textContent));
+    box.prepend(bar);
   }
+  setPm(state.pm);
   fillSelects();
 }
 
@@ -116,10 +125,21 @@ function render() {
   $('#empty').hidden = list.length > 0;
 }
 
+const INSTALL = { npm: 'npm install', pnpm: 'pnpm add', yarn: 'yarn add' };
+
+function setPm(pm) {
+  state.pm = INSTALL[pm] ? pm : 'npm';
+  localStorage.setItem('pi-pm', state.pm);
+  for (const box of document.querySelectorAll('.install .code[data-package]')) {
+    box.querySelector('code').textContent = `${INSTALL[state.pm]} ${box.dataset.package}`;
+  }
+  for (const b of document.querySelectorAll('.pm button')) b.setAttribute('aria-pressed', String(b.dataset.pm === state.pm));
+}
+
 function copyButton(text) {
   const btn = el('button', { type: 'button', class: 'copy', text: t('copy') });
   btn.addEventListener('click', async () => {
-    await navigator.clipboard.writeText(text);
+    await navigator.clipboard.writeText(typeof text === 'function' ? text() : text);
     btn.textContent = t('copied');
     setTimeout(() => { btn.textContent = t('copy'); }, 1500);
   });
