@@ -21,6 +21,7 @@
       </div>
       <nav class="hero-links">
         <a id="download-zip" class="btn primary" data-i18n="download" href="https://github.com/codavaio/codava-payment-icons/releases/latest"></a>
+        <a class="btn" href="#install" data-i18n="installTitle"></a>
         <a class="btn" data-i18n="requestIcon" href="https://github.com/codavaio/codava-payment-icons/issues/new?template=request-icon.yml"></a>
         <a class="btn" data-i18n="github" href="https://github.com/codavaio/codava-payment-icons"></a>
         <button type="button" class="btn ghost" id="lang-toggle" data-i18n="language"></button>
@@ -43,6 +44,48 @@
     <p class="empty" id="empty" hidden data-i18n="noResults"></p>
     <ul class="grid" id="grid"></ul>
   </main>
+
+  <section class="install" id="install" aria-labelledby="install-title">
+    <h2 id="install-title" data-i18n="installTitle"></h2>
+    <p class="install-intro" data-i18n="installIntro"></p>
+    <div class="install-grid">
+      <article class="install-card">
+        <h3 data-i18n="installHtmlTitle"></h3>
+        <p data-i18n="installHtmlText"></p>
+        <div class="code"><pre dir="ltr"><code>&lt;img src="https://cdn.jsdelivr.net/npm/@codavaio/codava-payment-icons@1/icons/yemen/wallets/jaib-64.webp" alt="Jaib" width="48" height="48"&gt;</code></pre></div>
+      </article>
+      <article class="install-card">
+        <h3 data-i18n="installJsTitle"></h3>
+        <p data-i18n="installJsText"></p>
+        <div class="code"><pre dir="ltr"><code>npm install @codavaio/codava-payment-icons</code></pre></div>
+        <div class="code"><pre dir="ltr"><code>import { iconUrl, getIcon, searchIcons } from '@codavaio/codava-payment-icons';
+
+iconUrl('jaib', { size: 64 });
+getIcon('kuraimi-jawal').name.ar;
+searchIcons('كريمي');</code></pre></div>
+      </article>
+      <article class="install-card">
+        <h3 data-i18n="installVueTitle"></h3>
+        <p data-i18n="installVueText"></p>
+        <div class="code"><pre dir="ltr"><code>npm install @codavaio/codava-payment-icons-vue</code></pre></div>
+        <div class="code"><pre dir="ltr"><code>import { createPaymentIcons } from '@codavaio/codava-payment-icons-vue';
+
+app.use(createPaymentIcons({ locale: 'ar' }));</code></pre></div>
+        <div class="code"><pre dir="ltr"><code>&lt;PaymentIcon name="jawali" :size="40" /&gt;</code></pre></div>
+      </article>
+      <article class="install-card">
+        <h3 data-i18n="installReactTitle"></h3>
+        <p data-i18n="installReactText"></p>
+        <div class="code"><pre dir="ltr"><code>npm install @codavaio/codava-payment-icons-react</code></pre></div>
+        <div class="code"><pre dir="ltr"><code>import { PaymentIcon, PaymentIconsProvider } from '@codavaio/codava-payment-icons-react';
+
+&lt;PaymentIconsProvider locale="ar"&gt;
+  &lt;PaymentIcon name="one-cash" size={40} /&gt;
+&lt;/PaymentIconsProvider&gt;</code></pre></div>
+      </article>
+    </div>
+    <p class="install-note" data-i18n="installNote"></p>
+  </section>
 
   <section class="faq" aria-labelledby="faq-title">
     <h2 id="faq-title" data-i18n="faqTitle"></h2>

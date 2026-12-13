@@ -55,6 +55,10 @@ function applyLocale() {
   for (const node of document.querySelectorAll('[data-i18n-label]')) node.setAttribute('aria-label', t(node.dataset.i18nLabel));
   $('#stats').textContent = t('stats', { count: catalog.icons.length, version: catalog.version });
   $('#download-zip').href = `https://github.com/codavaio/codava-payment-icons/releases/download/v${catalog.version}/codava-payment-icons-${catalog.version}.zip`;
+  for (const box of document.querySelectorAll('.install .code')) {
+    box.querySelector('.copy')?.remove();
+    box.append(copyButton(box.querySelector('pre').textContent));
+  }
   fillSelects();
 }
 
