@@ -1,6 +1,6 @@
 {
   "name": "@codavaio/codava-payment-icons",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Yemeni payment icons: logos of Yemen banks, bank apps, e-wallets (Jaib, Floosak, Jawali, ONE Cash, Kuraimi), remittance networks, payment gateways and card brands, with Arabic and English names. SVG, WebP and PNG, typed JS API, CDN and catalog.json.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",

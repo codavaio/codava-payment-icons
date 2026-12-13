@@ -6,27 +6,27 @@
   },
   "region": "yemen",
   "category": "gateways-and-switches",
-  "owner": "Tharwatt",
+  "owner": "Revolution of Technical Solutions",
   "status": "active",
-  "trademark": false,
-  "artwork_license": "MIT",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
   "verified_by_owner": false,
   "source": {
-    "kind": "codava-placeholder",
+    "kind": "maintainer-supplied",
     "page": null,
     "image": null,
     "original_size": [
-      512,
-      512
+      205,
+      118
     ],
-    "resolution": "raster-source",
+    "resolution": "limited-original-resolution",
     "checked_on": "2026-12-13"
   },
   "backplate": null,
   "added_in": "1.1.0",
   "keywords": {
-    "en": ["tharwatt", "link api gateway", "payment gateway"],
-    "ar": ["ثروات", "بوابة دفع"]
+    "en": ["revolution of technical solutions", "tharwatt", "link api gateway", "payment gateway"],
+    "ar": ["ثورة الحلول التقنية", "ثروات", "بوابة دفع"]
   },
-  "note": "Placeholder: a neutral Codava name tile, not the brand's logo. The operator's site (https://www.tharwatt.com/) shows the Tharwatt company logo but no RTS product mark; replace it when an official RTS logo is published."
+  "note": "Logo supplied by the maintainer at 205 × 118 px; replace it with a larger official file when one is published."
 }

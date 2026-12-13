@@ -6,7 +6,9 @@ market are the most valuable contributions.
 ## Ground rules for icons
 
 1. **Official sources only:** the owner's website, its official app-store listing, or a
-   central-bank directory. Link it in `source.page`.
+   central-bank directory. Link it in `source.page`. A maintainer may add a logo received
+   directly from its owner with `source.kind` set to `maintainer-supplied` and a `note`
+   saying where it came from.
 2. **Never redraw a logo.** No AI generation, no tracing that changes letterforms or colours.
    Only the canvas and padding are adjusted.
 3. **SVG only for true vectors.** If the owner publishes only a raster image, contribute

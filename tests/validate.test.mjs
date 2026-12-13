@@ -41,10 +41,11 @@ test('metadata mistakes are reported', async (t) => {
 
   const jawaliMeta = join(fixture, 'jawali', 'meta.json');
   const meta = JSON.parse(readFileSync(jawaliMeta, 'utf8'));
-  writeFileSync(jawaliMeta, JSON.stringify({ ...meta, slug: 'jaib', replaced_by: 'ghost', aliases: ['jaib'] }));
+  writeFileSync(jawaliMeta, JSON.stringify({ ...meta, slug: 'jaib', replaced_by: 'ghost', aliases: ['jaib'], source: { ...meta.source, page: null } }));
   writeFileSync(join(fixture, 'jaib', 'notes.txt'), 'x');
 
   const errors = (await validateIcons(loadIcons(dir))).join('\n');
+  assert.match(errors, /trademarked icons must cite source.page/);
   assert.match(errors, /slug "jaib" is already used/);
   assert.match(errors, /alias "jaib" collides/);
   assert.match(errors, /replaced_by points to unknown slug "ghost"/);

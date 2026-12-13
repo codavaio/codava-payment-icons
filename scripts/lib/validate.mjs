@@ -58,7 +58,10 @@ export async function validateIcons(icons = loadIcons(), taxonomy = loadTaxonomy
     if (!meta.trademark && !FREE_ARTWORK.has(meta.artwork_license)) {
       fail(rel, `non-trademark icons need free artwork (MIT, ISC or CC0-1.0), got ${meta.artwork_license}`);
     }
-    if (meta.trademark && !meta.source.page) fail(rel, 'trademarked icons must cite source.page');
+    if (meta.trademark && !meta.source.page) {
+      if (meta.source.kind !== 'maintainer-supplied') fail(rel, 'trademarked icons must cite source.page');
+      else if (!meta.note) fail(rel, 'maintainer-supplied logos without source.page need a note');
+    }
 
     if (!files.includes('icon.png')) {
       fail(rel, 'missing icon.png');

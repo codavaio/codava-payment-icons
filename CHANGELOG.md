@@ -4,6 +4,10 @@ This project follows [Semantic Versioning](https://semver.org/). Renaming or rem
 slug is a major release, adding icons is a minor release, and artwork or metadata fixes
 are patch releases.
 
+## 1.1.1
+
+- `rts` now shows the RTS logo (Revolution of Technical Solutions) in place of the placeholder tile.
+
 ## 1.1.0
 
 - Add `karam` (Karam wallet) and `rts` (RTS gateway by Tharwatt) to Yemen. Both are neutral
