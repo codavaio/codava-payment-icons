@@ -92,6 +92,6 @@ export const messages = {
 };
 
 export function translate(locale, key, params = {}) {
-  const text = messages[locale]?.[key] ?? messages.en[key] ?? key;
+  const text = messages[locale]?.[key] ?? messages.en[key] ?? '';
   return text.replace(/\{(\w+)\}/g, (_, name) => params[name] ?? '');
 }

@@ -1,6 +1,6 @@
 # Codava Payment Icons
 
-[العربية](README.ar.md) · [Browse the icons](https://icons.codava.io/) · [Request an icon](https://github.com/codavaio/payment-icons/issues/new?template=request-icon.yml)
+[العربية](README.ar.md) · [Browse the icons](https://codavaio.github.io/payment-icons/) · [Request an icon](https://github.com/codavaio/payment-icons/issues/new?template=request-icon.yml)
 
 Payment-method icons for **Yemen and the Arab region**: banks, bank apps, wallets,
 remittance networks, payment gateways, international card brands and generic payment
@@ -30,7 +30,7 @@ Formats: **WebP** and **PNG** at 32, 64, 128, 256 and 512 px for every icon, plu
 URL pattern: `https://cdn.codava.io/payment-icons/{version}/{region}/{category}/{slug}[-{size}].{webp|png|svg}`.
 Without a size suffix you get 512 px. `{version}` is either the major (`1`, follows every 1.x
 release) or an exact version (`1.0.0`, never changes). Every release is also mirrored on
-jsDelivr from npm: `https://cdn.jsdelivr.net/npm/@codavaio/payment-icons@1/icons/…`. Find every slug on the [icon site](https://icons.codava.io/)
+jsDelivr from npm: `https://cdn.jsdelivr.net/npm/@codavaio/payment-icons@1/icons/…`. Find every slug on the [icon site](https://codavaio.github.io/payment-icons/)
 or in `catalog.json`.
 
 ### JavaScript

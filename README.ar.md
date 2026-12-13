@@ -2,7 +2,7 @@
 
 # أيقونات الدفع من كودافا
 
-[English](README.md) · [تصفح الأيقونات](https://icons.codava.io/) · [اطلب أيقونة](https://github.com/codavaio/payment-icons/issues/new?template=request-icon.yml)
+[English](README.md) · [تصفح الأيقونات](https://codavaio.github.io/payment-icons/) · [اطلب أيقونة](https://github.com/codavaio/payment-icons/issues/new?template=request-icon.yml)
 
 مكتبة مفتوحة لأيقونات طرق الدفع في **اليمن والمنطقة العربية**: البنوك وتطبيقاتها، والمحافظ،
 وشبكات الحوالات، وبوابات الدفع، والبطاقات الدولية، وطرق الدفع العامة. لكل أيقونة **اسم عربي
@@ -35,7 +35,7 @@
 نمط الرابط: `https://cdn.codava.io/payment-icons/{version}/{region}/{category}/{slug}[-{size}].{webp|png|svg}`،
 وبدون لاحقة المقاس تحصل على 512 بكسل. `{version}` إما الإصدار الرئيسي (`1` ويتبع كل إصدارات 1.x)
 أو إصدار محدد (`1.0.0` ولا يتغير أبدًا). وكل إصدار متاح أيضًا عبر jsDelivr من npm:
-`https://cdn.jsdelivr.net/npm/@codavaio/payment-icons@1/icons/…`. تجد كل الأسماء في [موقع الأيقونات](https://icons.codava.io/)
+`https://cdn.jsdelivr.net/npm/@codavaio/payment-icons@1/icons/…`. تجد كل الأسماء في [موقع الأيقونات](https://codavaio.github.io/payment-icons/)
 أو في `catalog.json`.
 
 ### JavaScript وVue وReact

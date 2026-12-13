@@ -46,7 +46,10 @@ function applyLocale() {
   document.documentElement.lang = state.locale;
   document.documentElement.dir = state.locale === 'ar' ? 'rtl' : 'ltr';
   document.title = t('title');
-  for (const node of document.querySelectorAll('[data-i18n]')) node.textContent = t(node.dataset.i18n);
+  for (const node of document.querySelectorAll('[data-i18n]')) {
+    const text = t(node.dataset.i18n);
+    if (text) node.textContent = text;
+  }
   for (const node of document.querySelectorAll('[data-i18n-placeholder]')) node.placeholder = t(node.dataset.i18nPlaceholder);
   for (const node of document.querySelectorAll('[data-i18n-label]')) node.setAttribute('aria-label', t(node.dataset.i18nLabel));
   $('#stats').textContent = t('stats', { count: catalog.icons.length, version: catalog.version });

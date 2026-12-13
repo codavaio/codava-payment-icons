@@ -149,6 +149,19 @@ write(LARAVEL_CATALOG, json({ version, icons: slim }));
 
 const SITE = join(DIST, 'site');
 cpSync(join(ROOT, 'site'), SITE, { recursive: true });
+const assetHash = createHash('sha256')
+  .update(['app.js', 'i18n.js', 'styles.css', 'index.html'].map((f) => readFileSync(join(ROOT, 'site', f))).join('\0'))
+  .digest('hex').slice(0, 10);
+const rewrite = (file, pairs) => {
+  let text = readFileSync(join(SITE, file), 'utf8');
+  for (const [from, to] of pairs) {
+    if (!text.includes(from)) throw new Error(`site/${file}: "${from}" not found`);
+    text = text.replaceAll(from, to);
+  }
+  writeFileSync(join(SITE, file), text);
+};
+rewrite('index.html', [['href="styles.css"', `href="styles.css?v=${assetHash}"`], ['src="app.js"', `src="app.js?v=${assetHash}"`]]);
+rewrite('app.js', [["'./i18n.js'", `'./i18n.js?v=${assetHash}'`]]);
 cpSync(ICONS_OUT, join(SITE, 'icons'), { recursive: true });
 for (const f of ['catalog.json', 'catalog.csv', 'sprite.svg']) cpSync(join(DIST, f), join(SITE, f));
 
