@@ -3,7 +3,7 @@
   "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "Payment-method icons for Yemen and the Arab region, with Arabic and English names.",
+  "description": "Yemeni payment icons: logos of Yemen banks, bank apps, e-wallets (Jaib, Floosak, Jawali, ONE Cash, Kuraimi), remittance networks, payment gateways and card brands, with Arabic and English names. SVG, WebP and PNG, typed JS API, CDN and catalog.json.",
   "license": "MIT",
   "workspaces": [
     "packages/core",

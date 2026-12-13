@@ -19,6 +19,8 @@ packages/core/sprite.svg
 packages/core/LICENSE
 packages/core/TRADEMARKS.md
 packages/core/NOTICE
+packages/vue/LICENSE
+packages/react/LICENSE
 
 # AI tooling
 AGENTS.md

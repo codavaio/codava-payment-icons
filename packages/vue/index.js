@@ -1,5 +1,5 @@
 import { defineComponent, h, inject, unref } from 'vue';
-import { getIcon, iconSources, iconLabel, DEFAULT_BASE_URL } from '@codavaio/payment-icons';
+import { getIcon, iconSources, iconLabel, DEFAULT_BASE_URL } from '@codavaio/codava-payment-icons';
 
 export const PaymentIconsKey = Symbol('payment-icons');
 

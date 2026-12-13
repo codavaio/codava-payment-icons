@@ -4,11 +4,11 @@
     "type": "library",
     "license": "MIT",
     "keywords": ["laravel", "blade", "icons", "payment-icons", "payment-methods", "yemen", "arabic"],
-    "homepage": "https://github.com/codavaio/payment-icons",
+    "homepage": "https://github.com/codavaio/codava-payment-icons",
     "authors": [{ "name": "Codava", "homepage": "https://codava.io" }],
     "support": {
-        "issues": "https://github.com/codavaio/payment-icons/issues",
-        "source": "https://github.com/codavaio/payment-icons"
+        "issues": "https://github.com/codavaio/codava-payment-icons/issues",
+        "source": "https://github.com/codavaio/codava-payment-icons"
     },
     "require": {
         "php": "^8.2",

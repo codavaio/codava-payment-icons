@@ -1,5 +1,5 @@
 import type { ImgHTMLAttributes, ReactElement, ReactNode, Context } from 'react';
-import type { PaymentIconName, PaymentIconFormat } from '@codavaio/payment-icons';
+import type { PaymentIconName, PaymentIconFormat } from '@codavaio/codava-payment-icons';
 
 export interface PaymentIconsOptions {
   baseUrl?: string;

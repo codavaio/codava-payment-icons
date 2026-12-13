@@ -38,7 +38,7 @@ test('paths round sizes up and fall back from svg to webp', () => {
 });
 
 test('urls use the CDN by default and accept a base url', () => {
-  assert.equal(DEFAULT_BASE_URL, 'https://cdn.codava.io/payment-icons/1');
+  assert.equal(DEFAULT_BASE_URL, 'https://cdn.jsdelivr.net/npm/@codavaio/codava-payment-icons@1/icons');
   assert.equal(iconUrl('jaib', { size: 64 }), `${DEFAULT_BASE_URL}/yemen/wallets/jaib-64.webp`);
   assert.equal(iconUrl('jaib', { baseUrl: '/assets/pi/' }), '/assets/pi/yemen/wallets/jaib.webp');
 });

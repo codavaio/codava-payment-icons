@@ -37,7 +37,7 @@ If you own a brand in this library you can, at no cost:
 - **ask for a correction** (name, category, current identity);
 - **ask for removal.**
 
-Open a [brand-owner request](https://github.com/codavaio/payment-icons/issues/new?template=brand-owner.yml)
+Open a [brand-owner request](https://github.com/codavaio/codava-payment-icons/issues/new?template=brand-owner.yml)
 or email **brands@codava.io**. We reply within 5 business days. Removal requests from a
 verified owner are honoured in the next patch release and the icon is removed from the
 documentation site straight away. Owner-supplied artwork is marked
@@ -66,6 +66,6 @@ documentation site straight away. Owner-supplied artwork is marked
 ## لأصحاب العلامات
 
 يمكنك مجانًا إرسال شعار رسمي أو ملف متجهي، أو طلب تصحيح، أو طلب الحذف، عبر
-[نموذج أصحاب العلامات](https://github.com/codavaio/payment-icons/issues/new?template=brand-owner.yml)
+[نموذج أصحاب العلامات](https://github.com/codavaio/codava-payment-icons/issues/new?template=brand-owner.yml)
 أو البريد **brands@codava.io**. نرد خلال 5 أيام عمل، وتُنفذ طلبات الحذف من المالك الموثق في
 الإصدار التالي وتُخفى الأيقونة من موقع التوثيق فورًا.

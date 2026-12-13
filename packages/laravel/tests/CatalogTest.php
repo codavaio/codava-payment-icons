@@ -9,7 +9,7 @@ use InvalidArgumentException;
 
 class CatalogTest extends TestCase
 {
-    private const CDN = 'https://cdn.codava.io/payment-icons/1';
+    private const CDN = 'https://cdn.jsdelivr.net/npm/@codavaio/codava-payment-icons@1/icons';
 
     public function test_it_loads_the_generated_catalog(): void
     {

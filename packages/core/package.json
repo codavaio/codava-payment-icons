@@ -1,27 +1,52 @@
 {
-  "name": "@codavaio/payment-icons",
+  "name": "@codavaio/codava-payment-icons",
   "version": "1.1.0",
-  "description": "Payment-method icons for Yemen and the Arab region (banks, wallets, remittance networks, cards) with Arabic and English names.",
+  "description": "Yemeni payment icons: logos of Yemen banks, bank apps, e-wallets (Jaib, Floosak, Jawali, ONE Cash, Kuraimi), remittance networks, payment gateways and card brands, with Arabic and English names. SVG, WebP and PNG, typed JS API, CDN and catalog.json.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
   "author": "Codava (https://codava.io)",
-  "homepage": "https://github.com/codavaio/payment-icons#readme",
+  "homepage": "https://codavaio.github.io/codava-payment-icons/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/codavaio/payment-icons.git",
+    "url": "git+https://github.com/codavaio/codava-payment-icons.git",
     "directory": "packages/core"
   },
-  "bugs": "https://github.com/codavaio/payment-icons/issues",
+  "bugs": "https://github.com/codavaio/codava-payment-icons/issues",
   "keywords": [
-    "icons",
-    "payment-icons",
-    "payment-methods",
     "yemen",
-    "wallets",
-    "banks",
+    "yemeni",
+    "yemen-payment",
+    "yemen-banks",
+    "yemen-wallets",
+    "payment-icons",
+    "payment-logos",
+    "payment-method-icons",
+    "bank-logos",
+    "wallet-logos",
+    "e-wallet",
+    "mobile-wallet",
+    "remittance",
     "arabic",
+    "rtl",
+    "mena",
+    "arab",
     "svg",
-    "webp"
+    "webp",
+    "png",
+    "icons",
+    "logos",
+    "jaib",
+    "kuraimi",
+    "floosak",
+    "jawali",
+    "one-cash",
+    "mobile-money",
+    "checkout",
+    "fintech",
+    "اليمن",
+    "أيقونات-الدفع",
+    "شعارات-البنوك",
+    "محافظ-إلكترونية"
   ],
   "sideEffects": false,
   "main": "./index.js",
@@ -46,6 +71,14 @@
     "icons",
     "LICENSE",
     "TRADEMARKS.md",
-    "NOTICE"
-  ]
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "prepublishOnly": "node -e \"require('fs').accessSync('catalog.json')\" || (echo 'Run npm run build at the repository root first.' && exit 1)"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
 }

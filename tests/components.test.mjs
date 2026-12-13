@@ -7,7 +7,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { PaymentIcon as VueIcon, createPaymentIcons } from '../packages/vue/index.js';
 import { PaymentIcon as ReactIcon, PaymentIconsProvider } from '../packages/react/index.js';
 
-const CDN = 'https://cdn.codava.io/payment-icons/1';
+const CDN = 'https://cdn.jsdelivr.net/npm/@codavaio/codava-payment-icons@1/icons';
 
 test('Vue component renders a sized, localised image', async () => {
   const app = createSSRApp({ render: () => h(VueIcon, { name: 'jaib', size: 40, class: 'x' }) });

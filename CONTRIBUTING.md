@@ -49,16 +49,15 @@ Commit `packages/laravel/resources/catalog.json` when it changes; CI checks it i
 
 1. `node scripts/set-version.mjs 1.1.0`, then `npm install` and `npm run build`.
 2. Add a `## 1.1.0` section to `CHANGELOG.md`.
-3. Commit, tag `v1.1.0` and push the tag. The release workflow publishes the npm packages,
-   uploads the icons to `cdn.codava.io` (`payment-icons/1.1.0/` and `payment-icons/1/`) and
-   creates the GitHub release; Packagist updates from the tag.
+3. Commit, tag `v1.1.0` and push the tag. The release workflow publishes the npm packages and
+   creates the GitHub release; jsDelivr serves the icons from the npm package, and Packagist
+   updates from the tag.
 
-The release workflow runs in the `release` environment and needs the secrets `NPM_TOKEN`,
-`R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `CLOUDFLARE_ZONE_ID`,
-`CLOUDFLARE_API_TOKEN` and the variable `R2_BUCKET`.
+The release workflow runs in the `release` environment and needs the secret `NPM_TOKEN`.
 
-To honour a removal request, release a patch without the icon; the `1/` path drops it on
-upload. Delete it by hand from older exact-version folders in the bucket.
+To honour a removal request, release a patch without the icon; `@1` URLs drop it once jsDelivr
+picks up the release. Older exact versions stay on npm; ask npm support and jsDelivr to remove
+them if the request requires it.
 
 Adding icons is a minor release, artwork or metadata fixes are patches, and renaming or
 removing slugs is a major release.

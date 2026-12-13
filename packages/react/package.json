@@ -1,22 +1,56 @@
 {
-  "name": "@codavaio/payment-icons-react",
+  "name": "@codavaio/codava-payment-icons-react",
   "version": "1.1.0",
-  "description": "React component for Codava payment-method icons.",
+  "description": "React component for Yemeni payment icons: Yemen bank, e-wallet, remittance and card logos with Arabic and English alt text, RTL-ready.",
   "type": "module",
   "license": "MIT",
   "author": "Codava (https://codava.io)",
-  "homepage": "https://github.com/codavaio/payment-icons#readme",
+  "homepage": "https://codavaio.github.io/codava-payment-icons/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/codavaio/payment-icons.git",
+    "url": "git+https://github.com/codavaio/codava-payment-icons.git",
     "directory": "packages/react"
   },
+  "bugs": "https://github.com/codavaio/codava-payment-icons/issues",
   "keywords": [
     "react",
-    "icons",
-    "payment-icons",
+    "react-component",
+    "nextjs",
+    "jsx",
     "yemen",
-    "arabic"
+    "yemeni",
+    "yemen-payment",
+    "yemen-banks",
+    "yemen-wallets",
+    "payment-icons",
+    "payment-logos",
+    "payment-method-icons",
+    "bank-logos",
+    "wallet-logos",
+    "e-wallet",
+    "mobile-wallet",
+    "remittance",
+    "arabic",
+    "rtl",
+    "mena",
+    "arab",
+    "svg",
+    "webp",
+    "png",
+    "icons",
+    "logos",
+    "jaib",
+    "kuraimi",
+    "floosak",
+    "jawali",
+    "one-cash",
+    "mobile-money",
+    "checkout",
+    "fintech",
+    "اليمن",
+    "أيقونات-الدفع",
+    "شعارات-البنوك",
+    "محافظ-إلكترونية"
   ],
   "sideEffects": false,
   "main": "./index.js",
@@ -29,12 +63,18 @@
   },
   "files": [
     "index.js",
-    "index.d.ts"
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
   ],
   "dependencies": {
-    "@codavaio/payment-icons": "^1.0.0"
+    "@codavaio/codava-payment-icons": "^1.0.0"
   },
   "peerDependencies": {
     "react": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }

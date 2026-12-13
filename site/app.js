@@ -1,11 +1,11 @@
 import { messages, translate } from './i18n.js';
 
-const CDN = 'https://cdn.codava.io/payment-icons/1';
+const CDN = 'https://cdn.jsdelivr.net/npm/@codavaio/codava-payment-icons@1/icons';
 const SIZES = [32, 64, 128, 256, 512];
 const $ = (sel) => document.querySelector(sel);
 
 const state = {
-  locale: localStorage.getItem('pi-locale') ?? (navigator.language?.startsWith('ar') ? 'ar' : 'en'),
+  locale: new URLSearchParams(location.search).get('lang') ?? localStorage.getItem('pi-locale') ?? (navigator.language?.startsWith('ar') ? 'ar' : 'en'),
   query: '',
   region: '',
   category: '',
@@ -45,7 +45,8 @@ function file(icon, format, size = 512) {
 function applyLocale() {
   document.documentElement.lang = state.locale;
   document.documentElement.dir = state.locale === 'ar' ? 'rtl' : 'ltr';
-  document.title = t('title');
+  document.title = t('pageTitle');
+  document.querySelector('meta[name="description"]').content = t('metaDescription');
   for (const node of document.querySelectorAll('[data-i18n]')) {
     const text = t(node.dataset.i18n);
     if (text) node.textContent = text;
@@ -53,7 +54,7 @@ function applyLocale() {
   for (const node of document.querySelectorAll('[data-i18n-placeholder]')) node.placeholder = t(node.dataset.i18nPlaceholder);
   for (const node of document.querySelectorAll('[data-i18n-label]')) node.setAttribute('aria-label', t(node.dataset.i18nLabel));
   $('#stats').textContent = t('stats', { count: catalog.icons.length, version: catalog.version });
-  $('#download-zip').href = `https://github.com/codavaio/payment-icons/releases/download/v${catalog.version}/codava-payment-icons-${catalog.version}.zip`;
+  $('#download-zip').href = `https://github.com/codavaio/codava-payment-icons/releases/download/v${catalog.version}/codava-payment-icons-${catalog.version}.zip`;
   fillSelects();
 }
 
@@ -221,6 +222,9 @@ async function init() {
   $('#lang-toggle').addEventListener('click', () => {
     state.locale = state.locale === 'ar' ? 'en' : 'ar';
     localStorage.setItem('pi-locale', state.locale);
+    const url = new URL(location.href);
+    url.searchParams.set('lang', state.locale);
+    history.replaceState(null, '', url);
     applyLocale();
     render();
     $('#detail').close();

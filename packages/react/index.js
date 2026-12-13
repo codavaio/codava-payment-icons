@@ -1,5 +1,5 @@
 import { createContext, createElement, useContext } from 'react';
-import { getIcon, iconSources, iconLabel, DEFAULT_BASE_URL } from '@codavaio/payment-icons';
+import { getIcon, iconSources, iconLabel, DEFAULT_BASE_URL } from '@codavaio/codava-payment-icons';
 
 export const PaymentIconsContext = createContext({});
 

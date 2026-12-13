@@ -14,7 +14,7 @@ for (const file of ['package.json', 'packages/core/package.json', 'packages/vue/
   const path = join(ROOT, file);
   const pkg = JSON.parse(readFileSync(path, 'utf8'));
   pkg.version = version;
-  if (pkg.dependencies?.['@codavaio/payment-icons']) pkg.dependencies['@codavaio/payment-icons'] = range;
+  if (pkg.dependencies?.['@codavaio/codava-payment-icons']) pkg.dependencies['@codavaio/codava-payment-icons'] = range;
   writeFileSync(path, `${JSON.stringify(pkg, null, 2)}\n`);
 }
 console.log(`Set version ${version}. Run npm install, npm run build, update CHANGELOG.md, then tag v${version}.`);

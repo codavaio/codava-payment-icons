@@ -7,6 +7,7 @@ import sharp from 'sharp';
 import { ROOT, RASTER_SIZES, loadIcons, loadTaxonomy, rootVersion } from './lib/icons.mjs';
 import { validateIcons } from './lib/validate.mjs';
 import { optimizeSvg } from './lib/svg.mjs';
+import { writeSiteSeo } from './lib/seo.mjs';
 
 const DIST = join(ROOT, 'dist');
 const CORE = join(ROOT, 'packages', 'core');
@@ -135,10 +136,11 @@ const slim = catalog.map((i) => ({
 }));
 
 rmSync(join(CORE, 'icons'), { recursive: true, force: true });
-cpSync(ICONS_OUT, join(CORE, 'icons'), { recursive: true, filter: (src) => !src.endsWith('.png') });
+cpSync(ICONS_OUT, join(CORE, 'icons'), { recursive: true });
 cpSync(join(DIST, 'catalog.json'), join(CORE, 'catalog.json'));
 cpSync(join(DIST, 'sprite.svg'), join(CORE, 'sprite.svg'));
 for (const f of LEGAL_FILES) cpSync(join(ROOT, f), join(CORE, f));
+for (const pkg of ['vue', 'react']) cpSync(join(ROOT, 'LICENSE'), join(ROOT, 'packages', pkg, 'LICENSE'));
 write(join(CORE, 'catalog.js'),
   `export const version = ${JSON.stringify(version)};\nexport const icons = ${JSON.stringify(slim)};\n`);
 write(join(CORE, 'names.d.ts'),
@@ -164,6 +166,7 @@ rewrite('index.html', [['href="styles.css"', `href="styles.css?v=${assetHash}"`]
 rewrite('app.js', [["'./i18n.js'", `'./i18n.js?v=${assetHash}'`]]);
 cpSync(ICONS_OUT, join(SITE, 'icons'), { recursive: true });
 for (const f of ['catalog.json', 'catalog.csv', 'sprite.svg']) cpSync(join(DIST, f), join(SITE, f));
+await writeSiteSeo({ siteDir: SITE, iconsDir: ICONS_OUT, icons: catalog, taxonomy, version });
 
 const zipName = `codava-payment-icons-${version}.zip`;
 const RELEASE = join(DIST, 'release');

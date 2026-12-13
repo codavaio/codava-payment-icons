@@ -3,7 +3,7 @@ import { icons, version } from './catalog.js';
 export { icons, version };
 
 export const RASTER_SIZES = [32, 64, 128, 256, 512];
-export const DEFAULT_BASE_URL = `https://cdn.codava.io/payment-icons/${version.split('.')[0]}`;
+export const DEFAULT_BASE_URL = `https://cdn.jsdelivr.net/npm/@codavaio/codava-payment-icons@${version.split('.')[0]}/icons`;
 
 const bySlug = new Map();
 for (const icon of icons) {

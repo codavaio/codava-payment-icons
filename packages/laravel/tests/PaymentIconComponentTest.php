@@ -12,7 +12,7 @@ class PaymentIconComponentTest extends TestCase
     {
         $html = Blade::render('<x-payment-icon name="jaib" :size="40" class="rounded" />');
 
-        $this->assertStringContainsString('src="https://cdn.codava.io/payment-icons/1/yemen/wallets/jaib-64.webp"', $html);
+        $this->assertStringContainsString('src="https://cdn.jsdelivr.net/npm/@codavaio/codava-payment-icons@1/icons/yemen/wallets/jaib-64.webp"', $html);
         $this->assertStringContainsString('jaib-128.webp 2x', $html);
         $this->assertStringContainsString('width="40" height="40"', $html);
         $this->assertStringContainsString('class="rounded"', $html);

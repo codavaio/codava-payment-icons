@@ -1,5 +1,5 @@
 import type { DefineComponent, InjectionKey, Plugin, Ref } from 'vue';
-import type { PaymentIconName, PaymentIconFormat } from '@codavaio/payment-icons';
+import type { PaymentIconName, PaymentIconFormat } from '@codavaio/codava-payment-icons';
 
 type Reactiveish<T> = T | Ref<T> | (() => T);
 

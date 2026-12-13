@@ -6,7 +6,7 @@ body:
     id: where
     attributes:
       label: Icon slug or package
-      placeholder: jaib, @codavaio/payment-icons-vue, codavaio/payment-icons
+      placeholder: jaib, @codavaio/codava-payment-icons-vue, codavaio/payment-icons
     validations:
       required: true
   - type: textarea
