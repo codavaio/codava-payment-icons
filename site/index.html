@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="app.js"></script>
 </head>
-<body data-bg="light">
+<body data-bg="checker">
   <a class="skip" href="#grid" data-i18n="skip"></a>
   <header class="hero">
     <div class="hero-inner">
@@ -34,9 +34,9 @@
       <select id="region" data-i18n-label="region"></select>
       <select id="category" data-i18n-label="category"></select>
       <div class="segmented" role="group" data-i18n-label="background">
-        <button type="button" data-bg="light" data-i18n="bgLight" aria-pressed="true"></button>
+        <button type="button" data-bg="light" data-i18n="bgLight" aria-pressed="false"></button>
         <button type="button" data-bg="dark" data-i18n="bgDark" aria-pressed="false"></button>
-        <button type="button" data-bg="checker" data-i18n="bgChecker" aria-pressed="false"></button>
+        <button type="button" data-bg="checker" data-i18n="bgChecker" aria-pressed="true"></button>
       </div>
       <span class="count" id="count" aria-live="polite"></span>
     </div>

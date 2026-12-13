@@ -9,7 +9,7 @@ const state = {
   query: '',
   region: '',
   category: '',
-  bg: localStorage.getItem('pi-bg') ?? 'light',
+  bg: localStorage.getItem('pi-bg') ?? 'checker',
 };
 let catalog;
 
