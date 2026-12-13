@@ -1,0 +1,27 @@
+{
+  "slug": "al-saree-transfer",
+  "name": {
+    "en": "Al Saree Transfer",
+    "ar": "السريع للحوالات"
+  },
+  "region": "yemen",
+  "category": "remittance-networks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "exchange-company-partner-directory",
+    "page": "https://al-eyani.com/partners",
+    "image": "https://al-eyani.com/storage/partners/01KZW99JSN7CP91P7VP9245KX1.png",
+    "original_size": [
+      445,
+      449
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

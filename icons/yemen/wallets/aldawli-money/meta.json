@@ -1,0 +1,27 @@
+{
+  "slug": "aldawli-money",
+  "name": {
+    "en": "Aldawli Money",
+    "ar": "الدولي موني"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "central-bank-directory",
+    "page": "https://www.centralbank.gov.ye/Home/payment",
+    "image": "https://www.centralbank.gov.ye/images/pay6.png",
+    "original_size": [
+      225,
+      225
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

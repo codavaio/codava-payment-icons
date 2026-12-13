@@ -1,0 +1,27 @@
+{
+  "slug": "shamil-bank-of-yemen-and-bahrain",
+  "name": {
+    "en": "Shamil Bank Of Yemen And Bahrain",
+    "ar": "مصرف اليمن البحرين الشامل"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website-inline-svg",
+    "page": "https://www.sbyb.net/",
+    "image": "https://www.sbyb.net/#inline-logo-svg",
+    "original_size": [
+      1024,
+      339
+    ],
+    "resolution": "native-vector",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": "navy",
+  "added_in": "1.0.0"
+}

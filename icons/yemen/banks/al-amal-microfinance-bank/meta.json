@@ -1,0 +1,27 @@
+{
+  "slug": "al-amal-microfinance-bank",
+  "name": {
+    "en": "Al Amal Microfinance Bank",
+    "ar": "بنك الأمل للتمويل الأصغر"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "central-bank-directory",
+    "page": "https://alamalbank.com",
+    "image": "https://www.centralbank.gov.ye/UpldImgAndFile/image/BanksLogo_AMB.png",
+    "original_size": [
+      320,
+      185
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

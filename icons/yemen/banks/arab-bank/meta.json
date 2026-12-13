@@ -1,0 +1,27 @@
+{
+  "slug": "arab-bank",
+  "name": {
+    "en": "Arab Bank",
+    "ar": "البنك العربي"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://www.arabbank.com/",
+    "image": "https://www.arabbank.com/Mvc/Content/images/logo.svg",
+    "original_size": [
+      1024,
+      325
+    ],
+    "resolution": "native-vector",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

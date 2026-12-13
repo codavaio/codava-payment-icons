@@ -1,0 +1,23 @@
+name: Bug report
+description: Wrong name, broken file, or a package problem.
+labels: [bug]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Icon slug or package
+      placeholder: jaib, @codavaio/payment-icons-vue, codavaio/payment-icons
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: What you expected, what you got, and how to reproduce it.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: 1.0.0

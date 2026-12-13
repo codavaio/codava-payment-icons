@@ -1,0 +1,27 @@
+{
+  "slug": "meps-yemen",
+  "name": {
+    "en": "MEPS Yemen",
+    "ar": "مبس يمن"
+  },
+  "region": "yemen",
+  "category": "gateways-and-switches",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website-cdn",
+    "page": "https://www.mepsyemen.com/",
+    "image": "https://cdn.prod.website-files.com/63c40d3f58ee2efaea8cdba4/657c8c0068abc7efcd499314_Untitled-7-02.jpg",
+    "original_size": [
+      3594,
+      2170
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

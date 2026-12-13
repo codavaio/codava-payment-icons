@@ -1,0 +1,27 @@
+{
+  "slug": "amjaad-mobile",
+  "name": {
+    "en": "Amjaad Mobile",
+    "ar": "أمجاد موبايل"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "Amjaad Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=amjaad.bank&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/LmkMylAyEkeU8PwDQMc2LBEujqV78J6d9MmPtdLST0-8jDpiNTMhuBXlH-D8XhvMYlvJnbO7n5PlX19P2hSP__c=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

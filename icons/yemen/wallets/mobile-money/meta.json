@@ -1,0 +1,27 @@
+{
+  "slug": "mobile-money",
+  "name": {
+    "en": "Mobile Money",
+    "ar": "موبايل موني"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "CAC Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=cac.mobilemoney.app&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/fnxxZ7KP15EhtTTw23pVYEMICO4O8KKjkYSG3tOF5YfZYT5MbWflqaAyJmhWoizSru9pFXIR8m9mb17fzGAKxQ=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

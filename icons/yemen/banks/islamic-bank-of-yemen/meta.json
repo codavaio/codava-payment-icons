@@ -1,0 +1,27 @@
+{
+  "slug": "islamic-bank-of-yemen",
+  "name": {
+    "en": "Islamic Bank Of Yemen",
+    "ar": "البنك الإسلامي اليمني"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "central-bank-directory",
+    "page": "https://www.iby-bank.com/",
+    "image": "https://www.centralbank.gov.ye/UpldImgAndFile/image/IslamicBank.png",
+    "original_size": [
+      160,
+      202
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

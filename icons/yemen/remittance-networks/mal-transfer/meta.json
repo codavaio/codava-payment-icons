@@ -1,0 +1,27 @@
+{
+  "slug": "mal-transfer",
+  "name": {
+    "en": "Mal Transfer",
+    "ar": "مال للحوالات"
+  },
+  "region": "yemen",
+  "category": "remittance-networks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "exchange-company-partner-directory",
+    "page": "https://al-eyani.com/partners",
+    "image": "https://al-eyani.com/storage/partners/01KZW97VC9HH7Q6Q37G360SS7J.png",
+    "original_size": [
+      400,
+      400
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

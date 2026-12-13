@@ -1,0 +1,20 @@
+{
+  "regions": [
+    { "id": "yemen", "name": { "en": "Yemen", "ar": "اليمن" } },
+    { "id": "international", "name": { "en": "International", "ar": "دولية" } },
+    { "id": "generic", "name": { "en": "Generic methods", "ar": "طرق دفع عامة" } }
+  ],
+  "categories": [
+    { "id": "wallets", "region": "yemen", "name": { "en": "Wallets", "ar": "المحافظ" } },
+    { "id": "banks", "region": "yemen", "name": { "en": "Banks", "ar": "البنوك" } },
+    { "id": "bank-apps", "region": "yemen", "name": { "en": "Bank apps", "ar": "تطبيقات البنوك" } },
+    { "id": "remittance-networks", "region": "yemen", "name": { "en": "Remittance networks", "ar": "شبكات الحوالات" } },
+    { "id": "payment-services", "region": "yemen", "name": { "en": "Payment services and cards", "ar": "خدمات الدفع والبطاقات" } },
+    { "id": "merchant-apps", "region": "yemen", "name": { "en": "Merchant and agent apps", "ar": "تطبيقات التجار والوكلاء" } },
+    { "id": "gateways-and-switches", "region": "yemen", "name": { "en": "Gateways and switches", "ar": "بوابات الدفع والمقسمات" } },
+    { "id": "legacy", "region": "yemen", "name": { "en": "Former identities", "ar": "هويات سابقة" } },
+    { "id": "brands", "region": "international", "name": { "en": "Cards and services", "ar": "البطاقات والخدمات الدولية" } },
+    { "id": "wallets-and-transfers", "region": "international", "name": { "en": "Wallets and transfers", "ar": "المحافظ والتحويلات الدولية" } },
+    { "id": "methods", "region": "generic", "name": { "en": "Payment methods", "ar": "طرق الدفع العامة" } }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "jawali",
+  "name": {
+    "en": "Jawali",
+    "ar": "جوالي"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "WeCash",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.ama.wecashmobileapp&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/cdKHQ0C8LHUZ957w5cNWEXtZzCwntobKsfM4cipF0KR9_1Tv9ys0_5oNh0RCSwjpTzosfJ5J-fQGFvBq3vH2YA=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

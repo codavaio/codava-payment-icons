@@ -1,0 +1,27 @@
+{
+  "slug": "sadad-mobile",
+  "name": {
+    "en": "Sadad Mobile",
+    "ar": "سداد موبايل"
+  },
+  "region": "yemen",
+  "category": "payment-services",
+  "owner": "NetCoin Yemen",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.sadad.mobile.nc.app&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/zzzHbPELELekK_YGBOx7XyW9F29Jc2SHKEG-brNE1w4C9cYBf-E2in2Od4TOUXgjxrrx5p32xlPCqC6F4ZCiPw=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

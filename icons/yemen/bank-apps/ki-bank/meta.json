@@ -1,0 +1,27 @@
+{
+  "slug": "ki-bank",
+  "name": {
+    "en": "Ki Bank",
+    "ar": "كي بنك"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "Al Kuraimi Islamic Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.kuraimibank.kib&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/S62zBRU__SZs8OpYhF4t7Gc-yVpFdbh6AlDWXQDdfIXb4nYoCK2eAmn0f9-gBnSfzBc-weNYH6QiJfcZ_QajO-Q=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

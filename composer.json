@@ -1,0 +1,43 @@
+{
+    "name": "codavaio/payment-icons",
+    "description": "Payment-method icons for Yemen and the Arab region, with Arabic and English names, as a Laravel Blade component.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "blade", "icons", "payment-icons", "payment-methods", "yemen", "arabic"],
+    "homepage": "https://github.com/codavaio/payment-icons",
+    "authors": [{ "name": "Codava", "homepage": "https://codava.io" }],
+    "support": {
+        "issues": "https://github.com/codavaio/payment-icons/issues",
+        "source": "https://github.com/codavaio/payment-icons"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/view": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^11.0|^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": { "Codava\\PaymentIcons\\": "packages/laravel/src/" },
+        "files": ["packages/laravel/src/helpers.php"]
+    },
+    "autoload-dev": {
+        "psr-4": { "Codava\\PaymentIcons\\Tests\\": "packages/laravel/tests/" }
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["Codava\\PaymentIcons\\PaymentIconsServiceProvider"],
+            "aliases": { "PaymentIcons": "Codava\\PaymentIcons\\Facades\\PaymentIcons" }
+        }
+    },
+    "scripts": {
+        "test": "phpunit -c packages/laravel/phpunit.xml"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

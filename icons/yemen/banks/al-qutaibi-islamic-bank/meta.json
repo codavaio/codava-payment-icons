@@ -1,0 +1,27 @@
+{
+  "slug": "al-qutaibi-islamic-bank",
+  "name": {
+    "en": "Al Qutaibi Islamic Bank",
+    "ar": "بنك القطيبي الإسلامي"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "economic-association-directory",
+    "page": "https://eaf-ye.com/panel_discussions.php?page=Details&panel_discussions_id=7",
+    "image": "https://eaf-ye.com/admin/uploads/images/1694007621.webp",
+    "original_size": [
+      975,
+      542
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

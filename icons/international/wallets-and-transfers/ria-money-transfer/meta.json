@@ -1,0 +1,27 @@
+{
+  "slug": "ria-money-transfer",
+  "name": {
+    "en": "Ria Money Transfer",
+    "ar": "ريا موني"
+  },
+  "region": "international",
+  "category": "wallets-and-transfers",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.ria.moneytransfer&hl=en",
+    "image": "https://play-lh.googleusercontent.com/Vuj_twYKqqMONhnG6j2guhpVzN5oYhVMQPGgVrXXLkSOtHMuZQLP9BmUjsKfYaGqCzqI-5Zi9kvKIhEpZtzt=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

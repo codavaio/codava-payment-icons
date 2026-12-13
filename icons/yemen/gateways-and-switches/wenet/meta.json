@@ -1,0 +1,27 @@
+{
+  "slug": "wenet",
+  "name": {
+    "en": "WeNet",
+    "ar": "وينت"
+  },
+  "region": "yemen",
+  "category": "gateways-and-switches",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-shareholder-website",
+    "page": "https://www.sbyb.net/pages-section/1",
+    "image": "https://www.sbyb.net/upimages/pages/2/TYF2025-05-13-89412.jpg.webp",
+    "original_size": [
+      600,
+      395
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "m-floos",
+  "name": {
+    "en": "mFloos",
+    "ar": "إم فلوس"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "Al Kuraimi Islamic Microfinance Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=wallet.mfloos.com.mflooswallet.customer&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/KJ9gWWojVRQ_-pEK2-4RYOLu6fvbAIuaPPMLCC5TNwDq7NKtYilo-4k9Pgqe-_jU-0xHrDvDuOor2ceHpwX0Pw=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

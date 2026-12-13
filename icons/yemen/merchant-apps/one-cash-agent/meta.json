@@ -1,0 +1,27 @@
+{
+  "slug": "one-cash-agent",
+  "name": {
+    "en": "One Cash Agent",
+    "ar": "ون كاش الوكيل"
+  },
+  "region": "yemen",
+  "category": "merchant-apps",
+  "owner": "ONE Cash",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.one.oneagent&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/fjN4Dk6qZ-v-6dkIqhnP7QuZll6y7jLyVtWv7ui9nDbIwUdT4ZdvQMViDXGazQP4RBP4QEcQBbwH8qanY1sa=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

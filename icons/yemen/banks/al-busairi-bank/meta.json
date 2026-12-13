@@ -1,0 +1,27 @@
+{
+  "slug": "al-busairi-bank",
+  "name": {
+    "en": "Al Busairi Bank",
+    "ar": "بنك البسيري"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://albusairibank.com/",
+    "image": "https://albusairibank.com/images/logo-colored.png",
+    "original_size": [
+      763,
+      149
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

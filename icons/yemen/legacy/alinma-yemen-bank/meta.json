@@ -1,0 +1,29 @@
+{
+  "slug": "alinma-yemen-bank",
+  "name": {
+    "en": "Alinma Yemen Bank",
+    "ar": "بنك الإنماء اليمني"
+  },
+  "region": "yemen",
+  "category": "legacy",
+  "owner": null,
+  "status": "legacy",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://alinmabank.com/",
+    "image": "https://alinmabank.com/favicons/logo-only.png",
+    "original_size": [
+      91,
+      109
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0",
+  "replaced_by": "alwatan-bank",
+  "note": "Former Yemeni Alinma bank identity; current brand is Alwatan Bank. Not the Saudi Alinma Bank."
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "alsalam-capital-bank",
+  "name": {
+    "en": "Alsalam Capital Bank",
+    "ar": "بنك السلام كابيتال"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://www.alsalamcb.com/",
+    "image": "https://www.alsalamcb.com/uploads/settings/logo-dark.png",
+    "original_size": [
+      2206,
+      545
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": "navy",
+  "added_in": "1.0.0"
+}

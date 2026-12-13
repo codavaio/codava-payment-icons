@@ -1,0 +1,27 @@
+{
+  "slug": "yemen-national-wallet",
+  "name": {
+    "en": "Yemen National Wallet",
+    "ar": "المحفظة الوطنية اليمنية"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://apps.apple.com/us/app/yemen-national-wallet/id6503729833?uo=4",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/9d/fb/099dfbb8-5086-63ac-09aa-95616ede5c39/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "infinity-card",
+  "name": {
+    "en": "Infinity Card",
+    "ar": "إنفينيتي كارد"
+  },
+  "region": "yemen",
+  "category": "payment-services",
+  "owner": "Qasemi Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.qimb.cards&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/9qpxrTrMAUdGt5QETlh5gRSXH5dVtyYwQ9K4hg4QhBtXD00b2C1AjXmsBcr-GQaR3OpbCG1BVnMZflunG7KPng=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

@@ -1,0 +1,30 @@
+Codava Payment Icons
+Copyright (c) 2026 Codava
+
+This project includes artwork from the following open-source projects. Each
+icon's origin is recorded in its meta.json (source.page) and in catalog.json
+(artwork_license).
+
+Lucide (https://lucide.dev), ISC License
+  Copyright (c) Lucide Icons and Contributors
+  Full text: licenses/lucide-ISC.txt
+  Icons: account-balance, bank-deposit, bank-transfer, cheque, credit-card,
+  installments, mobile-wallet, payment-link, pos-payment, qr-payment,
+  store-pickup-payment
+  Changes: placed on a 512x512 canvas with uniform padding and rasterised.
+
+svg-credit-card-payment-icons (https://github.com/aaronfagan/svg-credit-card-payment-icons),
+Apache License 2.0
+  Copyright (c) Aaron Fagan
+  Full text: licenses/svg-credit-card-payment-icons-Apache-2.0.txt
+  Icons: alipay, american-express, diners-club, discover, jcb, maestro,
+  mastercard, paypal, unionpay, visa
+  Changes: placed on a 512x512 canvas with uniform padding, optimised with SVGO
+  and rasterised.
+
+Iconify "logos" and Simple Icons collections, CC0 1.0 artwork
+  Icons: apple-pay, google-pay, samsung-pay, stripe
+  Changes: placed on a 512x512 canvas with uniform padding.
+
+The brand names and logos depicted by these icons remain trademarks of their
+owners. The licences above cover the artwork files only; see TRADEMARKS.md.

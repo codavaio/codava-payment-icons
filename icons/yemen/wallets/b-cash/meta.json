@@ -1,0 +1,27 @@
+{
+  "slug": "b-cash",
+  "name": {
+    "en": "B Cash",
+    "ar": "بي كاش"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "Al Busairi Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=vertocore.apps.cashless.bpay.prod&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/ZcE3_vEn3gnN7nZTzd_6LVGdnXz27yOBoySUWTRXC4jfNG9Yv9B4iFuXi4nBnTIw_gFCecA_8toYrH2L0oKeRg=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

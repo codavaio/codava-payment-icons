@@ -1,0 +1,27 @@
+{
+  "slug": "ybrd-islamic-bank",
+  "name": {
+    "en": "Ybrd Islamic Bank",
+    "ar": "البنك اليمني للإنشاء والتعمير الإسلامي"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "central-bank-directory",
+    "page": "https://www.centralbank.gov.ye/Home/Detail/28-00000/Banks",
+    "image": "https://www.centralbank.gov.ye/UpldImgAndFile/image/BanksLogo_YBRD-IB.png",
+    "original_size": [
+      328,
+      373
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

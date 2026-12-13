@@ -1,0 +1,27 @@
+{
+  "slug": "saba-cash",
+  "name": {
+    "en": "Saba Cash",
+    "ar": "سبأ كاش"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "Sabafon / CAC Islamic",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.yottagate.sabacash&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/Hz6xksuIwUahWGiQGMTYcUytw2RZKlkBBGNFTNNpLJZpbryhhv5PGXO2aC0pZdwC_Sk9mLrnUSnLhw2Fg7rx=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

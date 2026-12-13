@@ -1,0 +1,27 @@
+{
+  "slug": "shumul-cash",
+  "name": {
+    "en": "Shumul Cash",
+    "ar": "شمول كاش"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "Shumul Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.newsmart.shumul_wallet&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/iBF1tZFhYjeC0E7z6WcCmVZg0PHJP8Gz9b1fmj8oYwzF1dHk5-id0lEoVMrP12WJXgz9u80vtHPahRCR9GYbFQ=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

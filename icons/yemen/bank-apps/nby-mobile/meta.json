@@ -1,0 +1,27 @@
+{
+  "slug": "nby-mobile",
+  "name": {
+    "en": "NBY Mobile",
+    "ar": "الأهلي موبايل"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "National Bank of Yemen",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.nby&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/Oa0OnQsdVXugt7gnV5ZsqZ4JGDyIt2RS-rgNvd8ms5mkg9pvEGzT1_RdUw177FHcCMLK-0OYMwn2Hk2KURp8T9A=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

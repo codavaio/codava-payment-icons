@@ -1,0 +1,27 @@
+{
+  "slug": "yemen-and-gulf-bank",
+  "name": {
+    "en": "Yemen And Gulf Bank",
+    "ar": "بنك اليمن والخليج"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "international-organization-directory",
+    "page": "https://www.developmentaid.org/organizations/view/548694/yemen-gulf-bank",
+    "image": "https://www.developmentaid.org/files/organizationLogos/yemen-gulf-bank-548694.jpg",
+    "original_size": [
+      400,
+      400
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

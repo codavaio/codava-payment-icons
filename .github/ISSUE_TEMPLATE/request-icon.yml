@@ -1,0 +1,58 @@
+name: Request an icon / طلب أيقونة
+description: Ask for a bank, wallet, remittance network or payment method that is missing.
+labels: [icon-request]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We add icons only from **public, official sources**: the owner's website, its official app-store page, or a central-bank directory.
+        نضيف الأيقونات من مصادر رسمية منشورة فقط: موقع المالك، أو صفحة تطبيقه الرسمية، أو دليل البنك المركزي.
+  - type: input
+    id: name_en
+    attributes:
+      label: Name in English
+      placeholder: Jaib Wallet
+    validations:
+      required: true
+  - type: input
+    id: name_ar
+    attributes:
+      label: الاسم بالعربية
+      placeholder: محفظة جيب
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Wallet
+        - Bank
+        - Bank app
+        - Remittance network
+        - Payment service or card
+        - Merchant or agent app
+        - Gateway or switch
+        - International brand
+        - Generic payment method
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      placeholder: Yemen
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+      description: Link to the page where the owner publishes the logo or app icon.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Former names, operator company, or anything that avoids confusion with a similar brand.

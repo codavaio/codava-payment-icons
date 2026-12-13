@@ -1,0 +1,27 @@
+{
+  "slug": "yemen-bank-for-reconstruction-and-development",
+  "name": {
+    "en": "Yemen Bank For Reconstruction And Development",
+    "ar": "البنك اليمني للإنشاء والتعمير"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "central-bank-directory",
+    "page": "https://ybrd-ye.com/",
+    "image": "https://www.centralbank.gov.ye/UpldImgAndFile/image/BanksLogo_YBRD.png",
+    "original_size": [
+      329,
+      271
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

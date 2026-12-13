@@ -1,0 +1,33 @@
+{
+  "name": "codava-payment-icons-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Payment-method icons for Yemen and the Arab region, with Arabic and English names.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/core",
+    "packages/vue",
+    "packages/react"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test 'tests/**/*.test.mjs'",
+    "contact-sheet": "node scripts/contact-sheet.mjs",
+    "set-version": "node scripts/set-version.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sharp": "^0.35.6",
+    "svgo": "^4.0.0",
+    "vue": "^3.5.0"
+  }
+}

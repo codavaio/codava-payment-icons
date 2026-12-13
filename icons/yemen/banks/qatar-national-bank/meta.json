@@ -1,0 +1,27 @@
+{
+  "slug": "qatar-national-bank",
+  "name": {
+    "en": "Qatar National Bank",
+    "ar": "بنك قطر الوطني"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "central-bank-directory",
+    "page": "https://www.qnb.com/",
+    "image": "https://www.centralbank.gov.ye/UpldImgAndFile/image/BanksLogo_QNB.png",
+    "original_size": [
+      331,
+      95
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

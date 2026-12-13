@@ -1,0 +1,27 @@
+{
+  "slug": "yemen-commercial-bank",
+  "name": {
+    "en": "Yemen Commercial Bank",
+    "ar": "البنك التجاري اليمني"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "central-bank-directory",
+    "page": "https://www.ycb.bank/",
+    "image": "https://www.centralbank.gov.ye/UpldImgAndFile/image/BanksLogo_YCB.png",
+    "original_size": [
+      329,
+      192
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

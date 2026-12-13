@@ -1,0 +1,27 @@
+{
+  "slug": "shilling",
+  "name": {
+    "en": "Shilling",
+    "ar": "شلن"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "Al Qutaibi Islamic Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.qualityconnect.alqutaibi&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/VH55fWZO3nQMl9vuCz_rPsuaNQIj0vRCH6GPKuM6eCpDuF2tJRJIOxpUDt28ms7df49wYqw4M5J2bqPxL_FyeKg=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

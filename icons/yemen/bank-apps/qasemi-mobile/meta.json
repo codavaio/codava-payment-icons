@@ -1,0 +1,27 @@
+{
+  "slug": "qasemi-mobile",
+  "name": {
+    "en": "Qasemi Mobile",
+    "ar": "القاسمي موبايل"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "Qasemi Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.qasimibank.alqasimi&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/ZNLIBVgYHXwfTPXxaV2bYqgXIf57vE5qgq47TsHrJciBWu-JSKPC_5ONrgFeF8KH033L7JCoG0J5qsJm0AlfZg=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

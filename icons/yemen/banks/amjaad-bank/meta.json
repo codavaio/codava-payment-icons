@@ -1,0 +1,27 @@
+{
+  "slug": "amjaad-bank",
+  "name": {
+    "en": "Amjaad Bank",
+    "ar": "بنك أمجاد"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://amjaadbank.com/ar",
+    "image": "https://amjaadbank.com/small_logo.svg",
+    "original_size": [
+      1024,
+      543
+    ],
+    "resolution": "native-vector",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

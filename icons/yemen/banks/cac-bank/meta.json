@@ -1,0 +1,27 @@
+{
+  "slug": "cac-bank",
+  "name": {
+    "en": "CAC Bank",
+    "ar": "كاك بنك"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "central-bank-directory",
+    "page": "https://www.cacbank.com.ye",
+    "image": "https://www.centralbank.gov.ye/UpldImgAndFile/image/BanksLogo_CACB.png",
+    "original_size": [
+      330,
+      185
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

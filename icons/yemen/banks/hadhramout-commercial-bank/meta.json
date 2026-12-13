@@ -1,0 +1,27 @@
+{
+  "slug": "hadhramout-commercial-bank",
+  "name": {
+    "en": "Hadhramout Commercial Bank",
+    "ar": "بنك حضرموت التجاري"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://www.hadhramoutbank.com",
+    "image": "https://www.hadhramoutbank.com/favicon/android-chrome-512x512.png",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

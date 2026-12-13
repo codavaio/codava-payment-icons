@@ -1,0 +1,27 @@
+{
+  "slug": "yemen-kuwait-bank",
+  "name": {
+    "en": "Yemen Kuwait Bank",
+    "ar": "بنك اليمن والكويت"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://www.yk-bank.com/",
+    "image": "https://www.yk-bank.com/public/storage/01HXEFRE7ZMKW6CZQJ0WN4KQZ5.png",
+    "original_size": [
+      384,
+      141
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": "navy",
+  "added_in": "1.0.0"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "al-busairi-mobile",
+  "name": {
+    "en": "Al Busairi Mobile",
+    "ar": "البسيري موبايل"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "Al Busairi Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.icsfs.busairi&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/TIKbxSYVL4KXWdFYLtZtVvkYsee2djFlQp3t1e4vn9siHHgtiNqbETw4etoWaXmx3PeZSTMdtKBfW2lIk3c2KQ=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

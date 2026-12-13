@@ -1,0 +1,27 @@
+{
+  "slug": "al-qutaibi-mobile",
+  "name": {
+    "en": "Al Qutaibi Mobile",
+    "ar": "القطيبي موبايل"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "Al Qutaibi Islamic Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.qtbbank.alqutaibi&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/KAA5ZsJVwXdIo0hMAEf4WYgLjCp_jZz8kOTp9bTQo3vQKtJlhBV4FulzjecjqWRVYIwKM0DA4SNBuYbJY2LS2ck=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

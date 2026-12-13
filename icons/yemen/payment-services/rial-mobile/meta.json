@@ -1,0 +1,27 @@
+{
+  "slug": "rial-mobile",
+  "name": {
+    "en": "Rial Mobile",
+    "ar": "ريال موبايل"
+  },
+  "region": "yemen",
+  "category": "payment-services",
+  "owner": "Yemen Mobile",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=yemenmobile.app.com.railmobile&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/Mz8N8q-cj6MfL6T_xc3Sj2XRC5hPdy630-OngOlhPbydclas-hLi4YnquWDOvI8uUrs3h0AiChrSQlWGvROm6g=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

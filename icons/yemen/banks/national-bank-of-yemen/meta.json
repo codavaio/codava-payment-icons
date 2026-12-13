@@ -1,0 +1,27 @@
+{
+  "slug": "national-bank-of-yemen",
+  "name": {
+    "en": "National Bank Of Yemen",
+    "ar": "البنك الأهلي اليمني"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://nbyemen.com/iNav/default.html",
+    "image": "https://nbyemen.com/iNav/images/png_logo.webp",
+    "original_size": [
+      400,
+      90
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

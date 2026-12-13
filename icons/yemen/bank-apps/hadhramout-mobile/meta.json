@@ -1,0 +1,27 @@
+{
+  "slug": "hadhramout-mobile",
+  "name": {
+    "en": "Hadhramout Mobile",
+    "ar": "حضرموت موبايل"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "Hadhramout Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.icsfs.hadhramout&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/6L2LFhIZufIMu0HG40ZjAGRU_FppqzDICpK06B5O-uJw_-x_o5GBHp55JQzAVTnaxETIPlZ-9re4wz63NYNYFG4=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

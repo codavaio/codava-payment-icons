@@ -1,0 +1,27 @@
+{
+  "slug": "shamil-money",
+  "name": {
+    "en": "Shamil Money",
+    "ar": "شامل موني"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "Shamil Bank of Yemen and Bahrain",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=shamil.bank.yemen.bahrain.wallet.money&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/4PSTqHTLGFRCm5PNHLK1dMO2aMkqd-RsPCsSMPm4WZlmeUm64g5Bf5NxY1QWZnIa3mBMgJacW7b0Xpoclv1ZMw=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

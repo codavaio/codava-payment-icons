@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/codavaio/payment-icons/schema/meta.schema.json",
+  "title": "Payment icon metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "name", "region", "category", "owner", "status", "trademark", "artwork_license", "verified_by_owner", "source", "backplate", "added_in"],
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64 },
+    "name": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["en", "ar"],
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "ar": { "type": "string", "minLength": 1 }
+      }
+    },
+    "region": { "type": "string" },
+    "category": { "type": "string" },
+    "owner": { "type": ["string", "null"] },
+    "status": { "enum": ["active", "legacy"] },
+    "trademark": { "type": "boolean" },
+    "artwork_license": { "enum": ["MIT", "ISC", "Apache-2.0", "CC0-1.0", "owner-reserved", "owner-granted"] },
+    "verified_by_owner": { "type": "boolean" },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "page", "image", "original_size", "resolution", "checked_on"],
+      "properties": {
+        "kind": { "type": "string", "minLength": 1 },
+        "page": { "type": ["string", "null"], "format": "uri" },
+        "image": { "type": ["string", "null"], "format": "uri" },
+        "original_size": { "type": "array", "items": { "type": "integer", "minimum": 1 }, "minItems": 2, "maxItems": 2 },
+        "resolution": { "enum": ["native-vector", "raster-source", "limited-original-resolution"] },
+        "checked_on": { "type": "string", "format": "date" }
+      }
+    },
+    "backplate": { "enum": ["navy", null] },
+    "added_in": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "replaced_by": { "type": "string" },
+    "same_artwork_as": { "type": "string" },
+    "aliases": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }, "uniqueItems": true },
+    "keywords": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "en": { "type": "array", "items": { "type": "string" } },
+        "ar": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "note": { "type": "string" }
+  }
+}

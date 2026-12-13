@@ -1,0 +1,27 @@
+{
+  "slug": "easy-wallet",
+  "name": {
+    "en": "Easy Wallet",
+    "ar": "إيزي"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "Tharwat",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.easy_aio.client&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/zNc2yh5uga4GBRv0AiXGgE4LHbLupRKwkULQz3tj1pDUH0CW9rHlsZbk10PYLP-Ry7mBmT-0aXMLSLPeBqQWSA=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

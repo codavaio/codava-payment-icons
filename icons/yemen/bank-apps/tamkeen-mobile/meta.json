@@ -1,0 +1,27 @@
+{
+  "slug": "tamkeen-mobile",
+  "name": {
+    "en": "Tamkeen Mobile",
+    "ar": "تمكين موبايل"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "Tamkeen Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.AamalTech.tamkeenbank&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/jaT3TLSBpYREiSxm4QKa1dzu5iYE4FuY9O2IfnzVD9riZWQ6gdBpRg9WVB5Rdk522zu55JZ48j1zY9rMGchQ9nw=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

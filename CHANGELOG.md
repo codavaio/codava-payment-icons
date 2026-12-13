@@ -1,0 +1,17 @@
+# Changelog
+
+This project follows [Semantic Versioning](https://semver.org/). Renaming or removing a
+slug is a major release, adding icons is a minor release, and artwork or metadata fixes
+are patch releases.
+
+## 1.0.0
+
+First public release.
+
+- 152 icons: 118 Yemeni, 21 international, 13 generic payment methods.
+- WebP and PNG at 32 to 512 px, SVG for 31 icons with a true vector source, and an SVG sprite.
+- Arabic and English names, source and rights information for every icon in `catalog.json` and `catalog.csv`.
+- Packages: `@codavaio/payment-icons`, `@codavaio/payment-icons-vue`, `@codavaio/payment-icons-react`, and `codavaio/payment-icons` for Laravel.
+- File paths drop the `payment-icons/v1/` prefix used by the internal 1.0 pack. Slugs are unchanged.
+- Icons are served from `https://cdn.codava.io/payment-icons/1/…` and mirrored on jsDelivr from npm.
+- `mada` and `wasil` are not included until an official source with clear terms is available.

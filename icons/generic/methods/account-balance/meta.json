@@ -1,0 +1,27 @@
+{
+  "slug": "account-balance",
+  "name": {
+    "en": "Account Balance",
+    "ar": "رصيد الحساب"
+  },
+  "region": "generic",
+  "category": "methods",
+  "owner": null,
+  "status": "active",
+  "trademark": false,
+  "artwork_license": "ISC",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "lucide-isc",
+    "page": "https://lucide.dev/icons/coins",
+    "image": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/coins.svg",
+    "original_size": [
+      1024,
+      1024
+    ],
+    "resolution": "native-vector",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

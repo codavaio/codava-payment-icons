@@ -1,0 +1,24 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.jpg binary
+
+# Keep the Composer archive small: it only needs the Laravel package.
+/.github export-ignore
+/icons export-ignore
+/data export-ignore
+/schema export-ignore
+/scripts export-ignore
+/site export-ignore
+/tests export-ignore
+/docs export-ignore
+/packages/core export-ignore
+/packages/vue export-ignore
+/packages/react export-ignore
+/packages/laravel/tests export-ignore
+/packages/laravel/phpunit.xml export-ignore
+/package.json export-ignore
+/package-lock.json export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/.editorconfig export-ignore

@@ -1,0 +1,27 @@
+{
+  "slug": "first-aden-bank",
+  "name": {
+    "en": "First Aden Bank",
+    "ar": "بنك عدن الأول"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://firstaden-bank.com/",
+    "image": "https://firstaden-bank.com/wp-content/uploads/2024/07/cropped-FAB-270x270-1.jpg",
+    "original_size": [
+      270,
+      270
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

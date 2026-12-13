@@ -1,0 +1,27 @@
+{
+  "slug": "cac-bank-aden",
+  "name": {
+    "en": "CAC Bank Aden",
+    "ar": "كاك بنك - عدن"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://cacbankye.com/",
+    "image": "https://cacbankye.com/wp-content/uploads/2024/04/CAC-Bank-Logo-White-Short-1.png",
+    "original_size": [
+      1701,
+      1701
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": "navy",
+  "added_in": "1.0.0"
+}

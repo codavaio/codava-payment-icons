@@ -1,0 +1,27 @@
+{
+  "slug": "alsalam-capital-mobile",
+  "name": {
+    "en": "Alsalam Capital Mobile",
+    "ar": "السلام كابيتال موبايل"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "Alsalam Capital Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.AamalTech.AlsalamCapitalBank&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/HZtn9hFRZsHkANu2WbY6rwlYrr8hsdtb86bWueMOOqccd0ftN_ib5ARiQESGeW5NbtgBp3oXhuPgsylPR8-T=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

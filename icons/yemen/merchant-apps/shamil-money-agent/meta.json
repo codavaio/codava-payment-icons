@@ -1,0 +1,27 @@
+{
+  "slug": "shamil-money-agent",
+  "name": {
+    "en": "Shamil Money Agent",
+    "ar": "شامل موني الوكيل"
+  },
+  "region": "yemen",
+  "category": "merchant-apps",
+  "owner": "Shamil Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=shamil.bank.yemen.bahrain.wallet.agent&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/mf66VmQa6KfrfK3gJZxDu9B83QmG3uDZCMgmBGlv6UdaWXGKCgMkn8r0V0cXxkjQyXWSBlIz3qFgIOx-ie_iXw=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "al-kuraimi-islamic-bank",
+  "name": {
+    "en": "Al Kuraimi Islamic Bank",
+    "ar": "بنك الكريمي الإسلامي"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "central-bank-directory",
+    "page": "https://kibanks.com/ar",
+    "image": "https://www.centralbank.gov.ye/UpldImgAndFile/image/BanksLogo_KIB.png",
+    "original_size": [
+      282,
+      274
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

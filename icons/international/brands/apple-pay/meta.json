@@ -1,0 +1,27 @@
+{
+  "slug": "apple-pay",
+  "name": {
+    "en": "Apple Pay",
+    "ar": "آبل باي"
+  },
+  "region": "international",
+  "category": "brands",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "CC0-1.0",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "third-party-brand-icon-library",
+    "page": "https://icon-sets.iconify.design/logos/apple-pay/",
+    "image": "https://api.iconify.design/logos/apple-pay.svg",
+    "original_size": [
+      1024,
+      421
+    ],
+    "resolution": "native-vector",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

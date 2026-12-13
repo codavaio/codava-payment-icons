@@ -1,0 +1,27 @@
+{
+  "slug": "aden-cash",
+  "name": {
+    "en": "Aden Cash",
+    "ar": "عدن كاش"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "Aden Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.adenBank.adenCash&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/npaOviz87j9HBzv-xNkpDufDRRwAgJ-ZPcHWYNtsC5IO7wb3ynVb4hnZaadvpEkCEi5bBYryy3zOtHlq9kQbSA=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "mastercard",
+  "name": {
+    "en": "Mastercard",
+    "ar": "ماستركارد"
+  },
+  "region": "international",
+  "category": "brands",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "Apache-2.0",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "third-party-brand-icon-library",
+    "page": "https://github.com/aaronfagan/svg-credit-card-payment-icons",
+    "image": "https://raw.githubusercontent.com/aaronfagan/svg-credit-card-payment-icons/main/flat/mastercard.svg",
+    "original_size": [
+      1024,
+      656
+    ],
+    "resolution": "native-vector",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

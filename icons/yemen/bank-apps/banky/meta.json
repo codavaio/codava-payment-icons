@@ -1,0 +1,27 @@
+{
+  "slug": "banky",
+  "name": {
+    "en": "Banky",
+    "ar": "بنكي"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "Yemen Kuwait Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.bankylite.commercial&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/-OubVAsv7N-iEDAvETZUqAN3PEtbeX_XGQNnKNpCAscoETT58oJPk-Lh_JiaFDlhENFOuZzguIE3M51lrma-cQ=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

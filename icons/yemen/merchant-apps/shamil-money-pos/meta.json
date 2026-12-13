@@ -1,0 +1,27 @@
+{
+  "slug": "shamil-money-pos",
+  "name": {
+    "en": "Shamil Money Pos",
+    "ar": "شامل موني نقاط البيع"
+  },
+  "region": "yemen",
+  "category": "merchant-apps",
+  "owner": "Shamil Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=shamil.bank.yemen.bahrain.wallet.pos&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/BqAWjz3r0xBmXjXSCczYyf4OqbMkV0LrK-BlHx1nm9gukG87Wk18OwYhvxUEAw3Je5F-Ek0Qp0zQ6bgSJKNDFw=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

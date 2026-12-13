@@ -1,0 +1,27 @@
+{
+  "slug": "bin-dowal-bank",
+  "name": {
+    "en": "Bin Dowal Bank",
+    "ar": "بنك بن دول"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://www.bank-bindowal.com/ar",
+    "image": "https://www.bank-bindowal.com/images/logo.png",
+    "original_size": [
+      2373,
+      508
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

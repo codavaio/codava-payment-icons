@@ -1,0 +1,27 @@
+{
+  "slug": "qasemi-bank",
+  "name": {
+    "en": "Qasemi Bank",
+    "ar": "بنك القاسمي"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://www.qasemibank.com/",
+    "image": "https://www.qasemibank.com/logo-icon.svg",
+    "original_size": [
+      1024,
+      1003
+    ],
+    "resolution": "native-vector",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

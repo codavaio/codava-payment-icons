@@ -1,0 +1,27 @@
+{
+  "slug": "hazmi-transfer",
+  "name": {
+    "en": "Hazmi Transfer",
+    "ar": "حزمي تحويل"
+  },
+  "region": "yemen",
+  "category": "remittance-networks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "exchange-company-partner-directory",
+    "page": "https://al-eyani.com/partners",
+    "image": "https://al-eyani.com/storage/partners/01KZW9CRGRK8ET887E9HEBQN8J.png",
+    "original_size": [
+      400,
+      400
+    ],
+    "resolution": "limited-original-resolution",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

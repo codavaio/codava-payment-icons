@@ -1,0 +1,27 @@
+{
+  "slug": "ratbi",
+  "name": {
+    "en": "Ratbi",
+    "ar": "راتبي"
+  },
+  "region": "yemen",
+  "category": "payment-services",
+  "owner": "Al Busairi Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.albusairibank.ratbi&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/_dNtwbgeRcjcy5DBoTm6lhCCgoyvjTHpvNWWFwhiIegYIeNYg8b4pwQXcrwTBCQgbC6HkPFweCJ5ZusLjoimMg=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

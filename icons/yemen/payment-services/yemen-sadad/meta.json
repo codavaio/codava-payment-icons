@@ -1,0 +1,27 @@
+{
+  "slug": "yemen-sadad",
+  "name": {
+    "en": "Yemen Sadad",
+    "ar": "يمن سداد"
+  },
+  "region": "yemen",
+  "category": "payment-services",
+  "owner": "S2D Platform",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=yemensadad.s2d.com&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/eN3ajQoAbaQOTWoIgrsnp3JeEf6gGMtQKNQOFkES4fq2mQJpzxINh_DdfOyTlHL4XvYBBmFu_k7yuhUxR3as=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

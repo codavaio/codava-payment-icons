@@ -1,0 +1,27 @@
+{
+  "slug": "google-pay",
+  "name": {
+    "en": "Google Pay",
+    "ar": "جوجل باي"
+  },
+  "region": "international",
+  "category": "brands",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "CC0-1.0",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "third-party-brand-icon-library",
+    "page": "https://icon-sets.iconify.design/logos/google-pay/",
+    "image": "https://api.iconify.design/logos/google-pay.svg",
+    "original_size": [
+      1024,
+      408
+    ],
+    "resolution": "native-vector",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

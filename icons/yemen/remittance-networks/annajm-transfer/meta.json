@@ -1,0 +1,27 @@
+{
+  "slug": "annajm-transfer",
+  "name": {
+    "en": "Annajm Transfer",
+    "ar": "النجم"
+  },
+  "region": "yemen",
+  "category": "remittance-networks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "exchange-company-partner-directory",
+    "page": "https://al-eyani.com/partners",
+    "image": "https://al-eyani.com/storage/partners/01KZW9DX61V5RM7C5M3W6C3DFE.png",
+    "original_size": [
+      640,
+      640
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

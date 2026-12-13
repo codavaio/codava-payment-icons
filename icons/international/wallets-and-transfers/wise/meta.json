@@ -1,0 +1,27 @@
+{
+  "slug": "wise",
+  "name": {
+    "en": "Wise",
+    "ar": "وايز"
+  },
+  "region": "international",
+  "category": "wallets-and-transfers",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.transferwise.android&hl=en",
+    "image": "https://play-lh.googleusercontent.com/kB33cohi8SVexROzpc3YB9o7fG0prnoG_jkANftvjyMKTZILBA1s1vYfvrEIWLiFDtouQLuyBYqk4VQPrPclGQ=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

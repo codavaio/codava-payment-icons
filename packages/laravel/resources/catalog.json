@@ -1,0 +1,3380 @@
+{
+  "version": "1.0.0",
+  "icons": [
+    {
+      "slug": "aden-cash",
+      "name": {
+        "en": "Aden Cash",
+        "ar": "عدن كاش"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/aden-cash",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "aldawli-money",
+      "name": {
+        "en": "Aldawli Money",
+        "ar": "الدولي موني"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/aldawli-money",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "b-cash",
+      "name": {
+        "en": "B Cash",
+        "ar": "بي كاش"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/b-cash",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "bin-dowal-pay",
+      "name": {
+        "en": "Bin Dowal Pay",
+        "ar": "بن دول باي"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/bin-dowal-pay",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "cash-wallet",
+      "name": {
+        "en": "Cash Wallet",
+        "ar": "كاش"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/cash-wallet",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "dafaa",
+      "name": {
+        "en": "Dafaa",
+        "ar": "دفع"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/dafaa",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "easy-wallet",
+      "name": {
+        "en": "Easy Wallet",
+        "ar": "إيزي"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/easy-wallet",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "floosak",
+      "name": {
+        "en": "Floosak",
+        "ar": "فلوسك"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/floosak",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "grosh-e",
+      "name": {
+        "en": "Grosh-e",
+        "ar": "قروشي"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/grosh-e",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "jaib",
+      "name": {
+        "en": "Jaib",
+        "ar": "جيب"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/jaib",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "jawali",
+      "name": {
+        "en": "Jawali",
+        "ar": "جوالي"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/jawali",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "m-floos",
+      "name": {
+        "en": "mFloos",
+        "ar": "إم فلوس"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/m-floos",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "mahfathati",
+      "name": {
+        "en": "Mahfathati",
+        "ar": "محفظتي"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/mahfathati",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "mobile-money",
+      "name": {
+        "en": "Mobile Money",
+        "ar": "موبايل موني"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/mobile-money",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "mpay",
+      "name": {
+        "en": "mPay",
+        "ar": "إم باي المتكاملة"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/mpay",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "one-cash",
+      "name": {
+        "en": "ONE Cash",
+        "ar": "ون كاش"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/one-cash",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "pyes",
+      "name": {
+        "en": "PYES",
+        "ar": "بيس"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/pyes",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "saba-cash",
+      "name": {
+        "en": "Saba Cash",
+        "ar": "سبأ كاش"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/saba-cash",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "shamil-money",
+      "name": {
+        "en": "Shamil Money",
+        "ar": "شامل موني"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/shamil-money",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "shilling",
+      "name": {
+        "en": "Shilling",
+        "ar": "شلن"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/shilling",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "shumul-cash",
+      "name": {
+        "en": "Shumul Cash",
+        "ar": "شمول كاش"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/shumul-cash",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "tamkeen-wallet",
+      "name": {
+        "en": "Tamkeen Wallet",
+        "ar": "تمكين والت"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/tamkeen-wallet",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "tejari-cash",
+      "name": {
+        "en": "Tejari Cash",
+        "ar": "تجاري كاش"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/tejari-cash",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "tejari-cash-plus",
+      "name": {
+        "en": "Tejari Cash Plus",
+        "ar": "تجاري كاش بلس"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/tejari-cash-plus",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "yemen-national-wallet",
+      "name": {
+        "en": "Yemen National Wallet",
+        "ar": "المحفظة الوطنية اليمنية"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/yemen-national-wallet",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "yemen-wallet",
+      "name": {
+        "en": "Yemen Wallet",
+        "ar": "يمن والت"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/yemen-wallet",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "aden-bank",
+      "name": {
+        "en": "Aden Bank",
+        "ar": "بنك عدن"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/aden-bank",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-amal-microfinance-bank",
+      "name": {
+        "en": "Al Amal Microfinance Bank",
+        "ar": "بنك الأمل للتمويل الأصغر"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/al-amal-microfinance-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-busairi-bank",
+      "name": {
+        "en": "Al Busairi Bank",
+        "ar": "بنك البسيري"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/al-busairi-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-kuraimi-islamic-bank",
+      "name": {
+        "en": "Al Kuraimi Islamic Bank",
+        "ar": "بنك الكريمي الإسلامي"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/al-kuraimi-islamic-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-kuraimi-islamic-microfinance-bank",
+      "name": {
+        "en": "Al Kuraimi Islamic Microfinance Bank",
+        "ar": "بنك الكريمي للتمويل الأصغر الإسلامي"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/al-kuraimi-islamic-microfinance-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-qutaibi-islamic-bank",
+      "name": {
+        "en": "Al Qutaibi Islamic Bank",
+        "ar": "بنك القطيبي الإسلامي"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/al-qutaibi-islamic-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "alsalam-capital-bank",
+      "name": {
+        "en": "Alsalam Capital Bank",
+        "ar": "بنك السلام كابيتال"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/alsalam-capital-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "alwatan-bank",
+      "name": {
+        "en": "Alwatan Bank",
+        "ar": "بنك الوطن"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/alwatan-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "amjaad-bank",
+      "name": {
+        "en": "Amjaad Bank",
+        "ar": "بنك أمجاد"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/amjaad-bank",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "arab-bank",
+      "name": {
+        "en": "Arab Bank",
+        "ar": "البنك العربي"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/arab-bank",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "bin-dowal-bank",
+      "name": {
+        "en": "Bin Dowal Bank",
+        "ar": "بنك بن دول"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/bin-dowal-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "cac-bank",
+      "name": {
+        "en": "CAC Bank",
+        "ar": "كاك بنك"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/cac-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "cac-bank-aden",
+      "name": {
+        "en": "CAC Bank Aden",
+        "ar": "كاك بنك - عدن"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/cac-bank-aden",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "cac-islamic-bank",
+      "name": {
+        "en": "Cac Islamic Bank",
+        "ar": "كاك الإسلامي"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/cac-islamic-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "first-aden-bank",
+      "name": {
+        "en": "First Aden Bank",
+        "ar": "بنك عدن الأول"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/first-aden-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "hadhramout-commercial-bank",
+      "name": {
+        "en": "Hadhramout Commercial Bank",
+        "ar": "بنك حضرموت التجاري"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/hadhramout-commercial-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "international-bank-of-yemen",
+      "name": {
+        "en": "International Bank Of Yemen",
+        "ar": "بنك اليمن الدولي"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/international-bank-of-yemen",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "islamic-bank-of-yemen",
+      "name": {
+        "en": "Islamic Bank Of Yemen",
+        "ar": "البنك الإسلامي اليمني"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/islamic-bank-of-yemen",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "national-bank-of-yemen",
+      "name": {
+        "en": "National Bank Of Yemen",
+        "ar": "البنك الأهلي اليمني"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/national-bank-of-yemen",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "qasemi-bank",
+      "name": {
+        "en": "Qasemi Bank",
+        "ar": "بنك القاسمي"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/qasemi-bank",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "qatar-national-bank",
+      "name": {
+        "en": "Qatar National Bank",
+        "ar": "بنك قطر الوطني"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/qatar-national-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "rafidain-bank-yemen",
+      "name": {
+        "en": "Rafidain Bank Yemen",
+        "ar": "مصرف الرافدين - اليمن"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/rafidain-bank-yemen",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "saba-islamic-bank",
+      "name": {
+        "en": "Saba Islamic Bank",
+        "ar": "بنك سبأ الإسلامي"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/saba-islamic-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "shamil-bank-of-yemen-and-bahrain",
+      "name": {
+        "en": "Shamil Bank Of Yemen And Bahrain",
+        "ar": "مصرف اليمن البحرين الشامل"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/shamil-bank-of-yemen-and-bahrain",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "sharq-yemeni-bank",
+      "name": {
+        "en": "Sharq Yemeni Bank",
+        "ar": "بنك الشرق اليمني"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/sharq-yemeni-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "shumul-bank",
+      "name": {
+        "en": "Shumul Bank",
+        "ar": "بنك الشمول"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/shumul-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "tadhamon-bank",
+      "name": {
+        "en": "Tadhamon Bank",
+        "ar": "بنك التضامن"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/tadhamon-bank",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "tamkeen-bank",
+      "name": {
+        "en": "Tamkeen Bank",
+        "ar": "بنك تمكين"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/tamkeen-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "united-bank-yemen",
+      "name": {
+        "en": "United Bank Yemen",
+        "ar": "يونايتد بنك - اليمن"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/united-bank-yemen",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "ybrd-islamic-bank",
+      "name": {
+        "en": "Ybrd Islamic Bank",
+        "ar": "البنك اليمني للإنشاء والتعمير الإسلامي"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/ybrd-islamic-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "yemen-and-gulf-bank",
+      "name": {
+        "en": "Yemen And Gulf Bank",
+        "ar": "بنك اليمن والخليج"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/yemen-and-gulf-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "yemen-bank-for-reconstruction-and-development",
+      "name": {
+        "en": "Yemen Bank For Reconstruction And Development",
+        "ar": "البنك اليمني للإنشاء والتعمير"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/yemen-bank-for-reconstruction-and-development",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "yemen-commercial-bank",
+      "name": {
+        "en": "Yemen Commercial Bank",
+        "ar": "البنك التجاري اليمني"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/yemen-commercial-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "yemen-kuwait-bank",
+      "name": {
+        "en": "Yemen Kuwait Bank",
+        "ar": "بنك اليمن والكويت"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/yemen-kuwait-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "yemen-kuwait-islamic-bank",
+      "name": {
+        "en": "Yemen Kuwait Islamic Bank",
+        "ar": "بنك اليمن والكويت الإسلامي"
+      },
+      "region": "yemen",
+      "category": "banks",
+      "path": "yemen/banks/yemen-kuwait-islamic-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "aden-bank-mobile",
+      "name": {
+        "en": "Aden Bank Mobile",
+        "ar": "بنك عدن موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/aden-bank-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-busairi-mobile",
+      "name": {
+        "en": "Al Busairi Mobile",
+        "ar": "البسيري موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/al-busairi-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-qutaibi-mobile",
+      "name": {
+        "en": "Al Qutaibi Mobile",
+        "ar": "القطيبي موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/al-qutaibi-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "alsalam-capital-mobile",
+      "name": {
+        "en": "Alsalam Capital Mobile",
+        "ar": "السلام كابيتال موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/alsalam-capital-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "alwatan-mobile",
+      "name": {
+        "en": "Alwatan Mobile",
+        "ar": "الوطن موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/alwatan-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "amjaad-mobile",
+      "name": {
+        "en": "Amjaad Mobile",
+        "ar": "أمجاد موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/amjaad-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "banky",
+      "name": {
+        "en": "Banky",
+        "ar": "بنكي"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/banky",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "bin-dowal-mobile",
+      "name": {
+        "en": "Bin Dowal Mobile",
+        "ar": "بن دول موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/bin-dowal-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "cac-banki",
+      "name": {
+        "en": "CAC Banki",
+        "ar": "كاك بنكي"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/cac-banki",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "cac-mobily",
+      "name": {
+        "en": "CAC Mobily",
+        "ar": "كاك موبايلي"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/cac-mobily",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "first-aden-mobile",
+      "name": {
+        "en": "First Aden Mobile",
+        "ar": "عدن الأول موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/first-aden-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "hadhramout-mobile",
+      "name": {
+        "en": "Hadhramout Mobile",
+        "ar": "حضرموت موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/hadhramout-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "ki-bank",
+      "name": {
+        "en": "Ki Bank",
+        "ar": "كي بنك"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/ki-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "kuraimi-jawal",
+      "name": {
+        "en": "Kuraimi Jawal",
+        "ar": "الكريمي جوال"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/kuraimi-jawal",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "nby-mobile",
+      "name": {
+        "en": "NBY Mobile",
+        "ar": "الأهلي موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/nby-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "qasemi-mobile",
+      "name": {
+        "en": "Qasemi Mobile",
+        "ar": "القاسمي موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/qasemi-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "saba-mobily",
+      "name": {
+        "en": "Saba Mobily",
+        "ar": "سبأ موبايلي"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/saba-mobily",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "sharq-yemeni-mobile",
+      "name": {
+        "en": "Sharq Yemeni Mobile",
+        "ar": "الشرق اليمني موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/sharq-yemeni-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "shumul-mobile",
+      "name": {
+        "en": "Shumul Mobile",
+        "ar": "الشمول موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/shumul-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "tadhamon-mobile",
+      "name": {
+        "en": "Tadhamon Mobile",
+        "ar": "تضامن موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/tadhamon-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "tamkeen-mobile",
+      "name": {
+        "en": "Tamkeen Mobile",
+        "ar": "تمكين موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/tamkeen-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "ybrd-mobile",
+      "name": {
+        "en": "YBRD Mobile",
+        "ar": "الإنشاء والتعمير موبايل"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/ybrd-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "ygb-now",
+      "name": {
+        "en": "YGBnow",
+        "ar": "واي جي بي ناو"
+      },
+      "region": "yemen",
+      "category": "bank-apps",
+      "path": "yemen/bank-apps/ygb-now",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-akwa-money",
+      "name": {
+        "en": "Al Akwa Money",
+        "ar": "الاكوع موني"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/al-akwa-money",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-amri-cash",
+      "name": {
+        "en": "Al Amri Cash",
+        "ar": "عامري كاش"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/al-amri-cash",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-emtiaz-transfer",
+      "name": {
+        "en": "Al Emtiaz Transfer",
+        "ar": "الإمتياز"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/al-emtiaz-transfer",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-hattar-express",
+      "name": {
+        "en": "Al Hattar Express",
+        "ar": "الهتار اكسبرس"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/al-hattar-express",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-momayaz-express",
+      "name": {
+        "en": "Al Momayaz Express",
+        "ar": "المميز اكسبرس"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/al-momayaz-express",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-saifi-cash",
+      "name": {
+        "en": "Al Saifi Cash",
+        "ar": "الصيفي كاش"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/al-saifi-cash",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "al-saree-transfer",
+      "name": {
+        "en": "Al Saree Transfer",
+        "ar": "السريع للحوالات"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/al-saree-transfer",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "almoheet-express",
+      "name": {
+        "en": "Almoheet Express",
+        "ar": "المحيط اكسبرس"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/almoheet-express",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "annajm-transfer",
+      "name": {
+        "en": "Annajm Transfer",
+        "ar": "النجم"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/annajm-transfer",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "barq-express",
+      "name": {
+        "en": "Barq Express",
+        "ar": "برق اكسبرس"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/barq-express",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "cac-transfer",
+      "name": {
+        "en": "CAC Transfer",
+        "ar": "كاك تحويل"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/cac-transfer",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "dadiah-transfer",
+      "name": {
+        "en": "Dadiah Transfer",
+        "ar": "دادية"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/dadiah-transfer",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "hazmi-transfer",
+      "name": {
+        "en": "Hazmi Transfer",
+        "ar": "حزمي تحويل"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/hazmi-transfer",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "hb-fast",
+      "name": {
+        "en": "Hb Fast",
+        "ar": "اتش بي فاست"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/hb-fast",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "kuraimi-express",
+      "name": {
+        "en": "Kuraimi Express",
+        "ar": "كريمي اكسبرس"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/kuraimi-express",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "mal-transfer",
+      "name": {
+        "en": "Mal Transfer",
+        "ar": "مال للحوالات"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/mal-transfer",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "quick-transfer",
+      "name": {
+        "en": "Quick Transfer",
+        "ar": "كويك للحوالات"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/quick-transfer",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "yemen-express",
+      "name": {
+        "en": "Yemen Express",
+        "ar": "يمن اكسبرس"
+      },
+      "region": "yemen",
+      "category": "remittance-networks",
+      "path": "yemen/remittance-networks/yemen-express",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "electronic-rial",
+      "name": {
+        "en": "Electronic Rial",
+        "ar": "الريال الإلكتروني"
+      },
+      "region": "yemen",
+      "category": "payment-services",
+      "path": "yemen/payment-services/electronic-rial",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "infinity-card",
+      "name": {
+        "en": "Infinity Card",
+        "ar": "إنفينيتي كارد"
+      },
+      "region": "yemen",
+      "category": "payment-services",
+      "path": "yemen/payment-services/infinity-card",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "muasalat",
+      "name": {
+        "en": "Muasalat (WaaS)",
+        "ar": "مواصلات"
+      },
+      "region": "yemen",
+      "category": "payment-services",
+      "path": "yemen/payment-services/muasalat",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "ratbi",
+      "name": {
+        "en": "Ratbi",
+        "ar": "راتبي"
+      },
+      "region": "yemen",
+      "category": "payment-services",
+      "path": "yemen/payment-services/ratbi",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "rial-mobile",
+      "name": {
+        "en": "Rial Mobile",
+        "ar": "ريال موبايل"
+      },
+      "region": "yemen",
+      "category": "payment-services",
+      "path": "yemen/payment-services/rial-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "sadad-mobile",
+      "name": {
+        "en": "Sadad Mobile",
+        "ar": "سداد موبايل"
+      },
+      "region": "yemen",
+      "category": "payment-services",
+      "path": "yemen/payment-services/sadad-mobile",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "yemen-sadad",
+      "name": {
+        "en": "Yemen Sadad",
+        "ar": "يمن سداد"
+      },
+      "region": "yemen",
+      "category": "payment-services",
+      "path": "yemen/payment-services/yemen-sadad",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "aden-cash-merchant-agent",
+      "name": {
+        "en": "Aden Cash Merchant Agent",
+        "ar": "عدن كاش التاجر والوكيل"
+      },
+      "region": "yemen",
+      "category": "merchant-apps",
+      "path": "yemen/merchant-apps/aden-cash-merchant-agent",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "mobile-money-business",
+      "name": {
+        "en": "Mobile Money Business",
+        "ar": "موبايل موني أعمال"
+      },
+      "region": "yemen",
+      "category": "merchant-apps",
+      "path": "yemen/merchant-apps/mobile-money-business",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "one-cash-agent",
+      "name": {
+        "en": "One Cash Agent",
+        "ar": "ون كاش الوكيل"
+      },
+      "region": "yemen",
+      "category": "merchant-apps",
+      "path": "yemen/merchant-apps/one-cash-agent",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "shamil-money-agent",
+      "name": {
+        "en": "Shamil Money Agent",
+        "ar": "شامل موني الوكيل"
+      },
+      "region": "yemen",
+      "category": "merchant-apps",
+      "path": "yemen/merchant-apps/shamil-money-agent",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "shamil-money-pos",
+      "name": {
+        "en": "Shamil Money Pos",
+        "ar": "شامل موني نقاط البيع"
+      },
+      "region": "yemen",
+      "category": "merchant-apps",
+      "path": "yemen/merchant-apps/shamil-money-pos",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "yemen-wallet-agent",
+      "name": {
+        "en": "Yemen Wallet Agent",
+        "ar": "يمن والت الوكيل"
+      },
+      "region": "yemen",
+      "category": "merchant-apps",
+      "path": "yemen/merchant-apps/yemen-wallet-agent",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "meps-yemen",
+      "name": {
+        "en": "MEPS Yemen",
+        "ar": "مبس يمن"
+      },
+      "region": "yemen",
+      "category": "gateways-and-switches",
+      "path": "yemen/gateways-and-switches/meps-yemen",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "wenet",
+      "name": {
+        "en": "WeNet",
+        "ar": "وينت"
+      },
+      "region": "yemen",
+      "category": "gateways-and-switches",
+      "path": "yemen/gateways-and-switches/wenet",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "alinma-yemen-bank",
+      "name": {
+        "en": "Alinma Yemen Bank",
+        "ar": "بنك الإنماء اليمني"
+      },
+      "region": "yemen",
+      "category": "legacy",
+      "path": "yemen/legacy/alinma-yemen-bank",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "legacy",
+      "replaced_by": "alwatan-bank",
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "alipay",
+      "name": {
+        "en": "Alipay",
+        "ar": "علي باي"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/alipay",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "american-express",
+      "name": {
+        "en": "American Express",
+        "ar": "أمريكان إكسبريس"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/american-express",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "apple-pay",
+      "name": {
+        "en": "Apple Pay",
+        "ar": "آبل باي"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/apple-pay",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "diners-club",
+      "name": {
+        "en": "Diners Club",
+        "ar": "داينرز كلوب"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/diners-club",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "discover",
+      "name": {
+        "en": "Discover",
+        "ar": "ديسكفر"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/discover",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "google-pay",
+      "name": {
+        "en": "Google Pay",
+        "ar": "جوجل باي"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/google-pay",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "jcb",
+      "name": {
+        "en": "JCB",
+        "ar": "جي سي بي"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/jcb",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "maestro",
+      "name": {
+        "en": "Maestro",
+        "ar": "مايسترو"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/maestro",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "mastercard",
+      "name": {
+        "en": "Mastercard",
+        "ar": "ماستركارد"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/mastercard",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "paypal",
+      "name": {
+        "en": "PayPal",
+        "ar": "بايبال"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/paypal",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "samsung-pay",
+      "name": {
+        "en": "Samsung Pay",
+        "ar": "سامسونج باي"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/samsung-pay",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "stripe",
+      "name": {
+        "en": "Stripe",
+        "ar": "سترايب"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/stripe",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "unionpay",
+      "name": {
+        "en": "Unionpay",
+        "ar": "يونيون باي"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/unionpay",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "visa",
+      "name": {
+        "en": "Visa",
+        "ar": "فيزا"
+      },
+      "region": "international",
+      "category": "brands",
+      "path": "international/brands/visa",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "google-wallet",
+      "name": {
+        "en": "Google Wallet",
+        "ar": "محفظة جوجل"
+      },
+      "region": "international",
+      "category": "wallets-and-transfers",
+      "path": "international/wallets-and-transfers/google-wallet",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "moneygram",
+      "name": {
+        "en": "Moneygram",
+        "ar": "موني غرام"
+      },
+      "region": "international",
+      "category": "wallets-and-transfers",
+      "path": "international/wallets-and-transfers/moneygram",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "payoneer",
+      "name": {
+        "en": "Payoneer",
+        "ar": "بايونير"
+      },
+      "region": "international",
+      "category": "wallets-and-transfers",
+      "path": "international/wallets-and-transfers/payoneer",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "ria-money-transfer",
+      "name": {
+        "en": "Ria Money Transfer",
+        "ar": "ريا موني"
+      },
+      "region": "international",
+      "category": "wallets-and-transfers",
+      "path": "international/wallets-and-transfers/ria-money-transfer",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "skrill",
+      "name": {
+        "en": "Skrill",
+        "ar": "سكريل"
+      },
+      "region": "international",
+      "category": "wallets-and-transfers",
+      "path": "international/wallets-and-transfers/skrill",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "western-union",
+      "name": {
+        "en": "Western Union",
+        "ar": "ويسترن يونيون"
+      },
+      "region": "international",
+      "category": "wallets-and-transfers",
+      "path": "international/wallets-and-transfers/western-union",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "wise",
+      "name": {
+        "en": "Wise",
+        "ar": "وايز"
+      },
+      "region": "international",
+      "category": "wallets-and-transfers",
+      "path": "international/wallets-and-transfers/wise",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "account-balance",
+      "name": {
+        "en": "Account Balance",
+        "ar": "رصيد الحساب"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/account-balance",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    },
+    {
+      "slug": "bank-deposit",
+      "name": {
+        "en": "Bank Deposit",
+        "ar": "إيداع بنكي"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/bank-deposit",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    },
+    {
+      "slug": "bank-transfer",
+      "name": {
+        "en": "Bank Transfer",
+        "ar": "تحويل بنكي"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/bank-transfer",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    },
+    {
+      "slug": "cash",
+      "name": {
+        "en": "Cash",
+        "ar": "نقدًا"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/cash",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    },
+    {
+      "slug": "cash-on-delivery",
+      "name": {
+        "en": "Cash On Delivery",
+        "ar": "الدفع نقدًا عند الاستلام"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/cash-on-delivery",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    },
+    {
+      "slug": "cheque",
+      "name": {
+        "en": "Cheque",
+        "ar": "شيك"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/cheque",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    },
+    {
+      "slug": "credit-card",
+      "name": {
+        "en": "Credit Card",
+        "ar": "بطاقة ائتمان"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/credit-card",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    },
+    {
+      "slug": "installments",
+      "name": {
+        "en": "Installments",
+        "ar": "الدفع بالتقسيط"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/installments",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    },
+    {
+      "slug": "mobile-wallet",
+      "name": {
+        "en": "Mobile Wallet",
+        "ar": "محفظة إلكترونية"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/mobile-wallet",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    },
+    {
+      "slug": "payment-link",
+      "name": {
+        "en": "Payment Link",
+        "ar": "رابط دفع"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/payment-link",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    },
+    {
+      "slug": "pos-payment",
+      "name": {
+        "en": "Pos Payment",
+        "ar": "دفع عبر نقطة بيع"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/pos-payment",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    },
+    {
+      "slug": "qr-payment",
+      "name": {
+        "en": "Qr Payment",
+        "ar": "دفع برمز QR"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/qr-payment",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    },
+    {
+      "slug": "store-pickup-payment",
+      "name": {
+        "en": "Store Pickup Payment",
+        "ar": "الدفع عند الاستلام من الفرع"
+      },
+      "region": "generic",
+      "category": "methods",
+      "path": "generic/methods/store-pickup-payment",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [],
+        "ar": []
+      },
+      "trademark": false
+    }
+  ]
+}

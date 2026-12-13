@@ -1,0 +1,27 @@
+{
+  "slug": "aden-bank",
+  "name": {
+    "en": "Aden Bank",
+    "ar": "بنك عدن"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://www.adenbank.com/",
+    "image": "https://www.adenbank.com/website/src/assets/images/Logo.svg",
+    "original_size": [
+      1024,
+      159
+    ],
+    "resolution": "native-vector",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": "navy",
+  "added_in": "1.0.0"
+}

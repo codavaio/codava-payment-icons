@@ -1,0 +1,45 @@
+name: Brand owner request / طلب من صاحب علامة
+description: Send official artwork, or ask for a correction or removal of your brand.
+labels: [brand-owner]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reaching out. We reply within 5 business days. If you prefer email, write to brands@codava.io.
+        شكرًا لتواصلكم. نرد خلال 5 أيام عمل، ويمكنكم المراسلة على brands@codava.io.
+  - type: input
+    id: slug
+    attributes:
+      label: Icon slug or name
+      placeholder: jaib
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request
+      options:
+        - Replace with official artwork (attach SVG or a large PNG)
+        - Correct the name, category or details
+        - Mark as a former identity and link the new one
+        - Remove the icon
+    validations:
+      required: true
+  - type: input
+    id: organisation
+    attributes:
+      label: Organisation and your role
+      placeholder: Marketing, Example Bank
+    validations:
+      required: true
+  - type: input
+    id: verification
+    attributes:
+      label: How can we verify you represent the owner?
+      description: For example, an official email domain we can reply to, or a link on your official site.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and attachments

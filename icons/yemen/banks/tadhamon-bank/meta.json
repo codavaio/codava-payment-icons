@@ -1,0 +1,27 @@
+{
+  "slug": "tadhamon-bank",
+  "name": {
+    "en": "Tadhamon Bank",
+    "ar": "بنك التضامن"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website-inline-svg",
+    "page": "https://www.tadhamonbank.com/",
+    "image": "https://www.tadhamonbank.com/#inline-logo-svg",
+    "original_size": [
+      1024,
+      415
+    ],
+    "resolution": "native-vector",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

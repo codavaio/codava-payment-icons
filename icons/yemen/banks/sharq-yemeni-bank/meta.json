@@ -1,0 +1,28 @@
+{
+  "slug": "sharq-yemeni-bank",
+  "name": {
+    "en": "Sharq Yemeni Bank",
+    "ar": "بنك الشرق اليمني"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-bank-app-mark",
+    "page": "https://play.google.com/store/apps/details?id=com.sharqabank.alsharqa&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/V_PfbwN3KGAZ-EhNZwJyB3jZLNEy6p8gCWwiLI0gTHPEaSeQaXasheXfB1SPsPh0iE8RqLPc1ISDyMP3WUOd5FE=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0",
+  "note": "Bank identity represented by the mark in the bank-published mobile app icon."
+}

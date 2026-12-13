@@ -1,0 +1,27 @@
+{
+  "slug": "ygb-now",
+  "name": {
+    "en": "YGBnow",
+    "ar": "واي جي بي ناو"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "Yemen Gulf Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.a2a.ygb&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/96ATnG4Buc59ECjpJIDIbuj6dfXWVP3pQb1vPrlBDxnsnMhx1RQA4BkwCLDSYGR_bEBXJMq8evgmBnqb7I4bp4g=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "tejari-cash",
+  "name": {
+    "en": "Tejari Cash",
+    "ar": "تجاري كاش"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "Yemen Commercial Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.Tejari.Cash&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/0fLc6njkkv-M50djkCp0eB_gZhQld7v5qF-yJslEuGx-adMf-wJ1oFyuvlRSNjnFPinw7oPD0_Wr4kDVOAi0Vg=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

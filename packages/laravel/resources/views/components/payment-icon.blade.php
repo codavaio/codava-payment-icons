@@ -1,0 +1,1 @@
+<img {{ $attributes->merge(['style' => 'object-fit: contain']) }} src="{{ $src }}" @if ($srcset) srcset="{{ $srcset }}" @endif alt="{{ $label }}" width="{{ $px }}" height="{{ $px }}" loading="lazy" decoding="async" data-payment-icon="{{ $slug }}">

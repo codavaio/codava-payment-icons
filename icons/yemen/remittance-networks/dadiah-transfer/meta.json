@@ -1,0 +1,27 @@
+{
+  "slug": "dadiah-transfer",
+  "name": {
+    "en": "Dadiah Transfer",
+    "ar": "دادية"
+  },
+  "region": "yemen",
+  "category": "remittance-networks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "exchange-company-partner-directory",
+    "page": "https://al-eyani.com/partners",
+    "image": "https://al-eyani.com/storage/partners/01KZW98RHE4MQCY9JW11CZ93YJ.jpeg",
+    "original_size": [
+      447,
+      447
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "first-aden-mobile",
+  "name": {
+    "en": "First Aden Mobile",
+    "ar": "عدن الأول موبايل"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "First Aden Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.AamalTech.FristAdenBank&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/Btt49S11moreYbv7XcsRrxduJ5S5EPhEg04nK15B1oFVBEUPv5ovnTrQwY_syIHBsOaa9mAdoh71ePJSYZw4-g=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

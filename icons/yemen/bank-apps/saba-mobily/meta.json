@@ -1,0 +1,27 @@
+{
+  "slug": "saba-mobily",
+  "name": {
+    "en": "Saba Mobily",
+    "ar": "سبأ موبايلي"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "Saba Islamic Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.howbani.pg.net.sabamobaily&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/2EMbuvNSsgJS1Kd4CbEoRGA4S5yJOm8hMYszYi8RcMBIzBfJiYwd3kkz0aE4KsxIlNqFKPscKEOJGarQNQIu4g=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

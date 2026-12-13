@@ -1,0 +1,27 @@
+{
+  "slug": "floosak",
+  "name": {
+    "en": "Floosak",
+    "ar": "فلوسك"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "Quality Connect / Yemen Kuwait Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=co.ysys.floosak&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/zFQM3P20sCb90Z6JHrp7vHAPJAPxXNDyMzVHxABxSMTWVA6i2mCKPQJhtLf3FUlV01jkVS87iDT_wa80NUaQLw=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

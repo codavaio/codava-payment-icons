@@ -1,0 +1,27 @@
+{
+  "slug": "moneygram",
+  "name": {
+    "en": "Moneygram",
+    "ar": "موني غرام"
+  },
+  "region": "international",
+  "category": "wallets-and-transfers",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.gpshopper.moneygram&hl=en",
+    "image": "https://play-lh.googleusercontent.com/KLt2b65OQg7qddMB_kI2dPLDL5HsirwG0bCcEqktUyPLfhhQJQOnEvKhhL_nDpy2bL8FWAOd9PzGBKw2u6bB=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

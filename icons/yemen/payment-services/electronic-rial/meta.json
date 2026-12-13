@@ -1,0 +1,27 @@
+{
+  "slug": "electronic-rial",
+  "name": {
+    "en": "Electronic Rial",
+    "ar": "الريال الإلكتروني"
+  },
+  "region": "yemen",
+  "category": "payment-services",
+  "owner": "Yemen Post",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.post.erial&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/aYdKonph1hLVwmwfsMD1EzkdoZMSQeQioNeUwDgV7ZB9cm8NntjWkd09dFgoSP72ipg50Ee0ZgTRdYprTgZP=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

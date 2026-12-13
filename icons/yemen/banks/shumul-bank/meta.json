@@ -1,0 +1,27 @@
+{
+  "slug": "shumul-bank",
+  "name": {
+    "en": "Shumul Bank",
+    "ar": "بنك الشمول"
+  },
+  "region": "yemen",
+  "category": "banks",
+  "owner": null,
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-website",
+    "page": "https://shumulbank.com/ar/",
+    "image": "https://shumulbank.com/wp-content/uploads/2023/11/Artboard-3-copy-2.png",
+    "original_size": [
+      3979,
+      873
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": "navy",
+  "added_in": "1.0.0"
+}

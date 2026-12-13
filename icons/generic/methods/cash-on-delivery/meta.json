@@ -1,0 +1,27 @@
+{
+  "slug": "cash-on-delivery",
+  "name": {
+    "en": "Cash On Delivery",
+    "ar": "الدفع نقدًا عند الاستلام"
+  },
+  "region": "generic",
+  "category": "methods",
+  "owner": "Codava custom artwork",
+  "status": "active",
+  "trademark": false,
+  "artwork_license": "MIT",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "custom-generated-artwork",
+    "page": null,
+    "image": null,
+    "original_size": [
+      1254,
+      1254
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

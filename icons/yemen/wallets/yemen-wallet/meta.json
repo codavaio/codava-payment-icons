@@ -1,0 +1,28 @@
+{
+  "slug": "yemen-wallet",
+  "name": {
+    "en": "Yemen Wallet",
+    "ar": "يمن والت"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "Yemen Post",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.s2m.yemenpost.customer.android&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/jfyCxdHbzQKp31Uam3bbHIONegwq9BEL6y4k16iAEGyquOf9GHeJKGVTWCSZs5_43upD3OJ6nloenvHv4h7J=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0",
+  "same_artwork_as": "yemen-wallet-agent"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "tamkeen-wallet",
+  "name": {
+    "en": "Tamkeen Wallet",
+    "ar": "تمكين والت"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "Tamkeen Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=com.aamal_tech.tamkeen_wallet&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/gxkJUXt63rI2Y73WQCNw6DdwrI7FCbqoVRUYKGwpIJb0GYlzNuddZn17Xzr-EkQ_ZM7OnLHtR9qwSJHmsg1RbA=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}

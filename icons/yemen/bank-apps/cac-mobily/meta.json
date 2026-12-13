@@ -1,0 +1,27 @@
+{
+  "slug": "cac-mobily",
+  "name": {
+    "en": "CAC Mobily",
+    "ar": "كاك موبايلي"
+  },
+  "region": "yemen",
+  "category": "bank-apps",
+  "owner": "CAC Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "official-app-store",
+    "page": "https://play.google.com/store/apps/details?id=cacbank.mobily.app&hl=en&gl=YE",
+    "image": "https://play-lh.googleusercontent.com/D_tlsBPQ7PIm7v-Jj3tGVqwfcurlNLBiSyD5HJRbIK-8UOhZ9FCluMPEZTbkTrL9B5JQFT6Sl1OEvsP4Fh-q=s512",
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-11-24"
+  },
+  "backplate": null,
+  "added_in": "1.0.0"
+}
