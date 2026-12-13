@@ -9,7 +9,7 @@ import { ROOT, rootVersion } from '../scripts/lib/icons.mjs';
 
 test('catalog matches the repository version and withholds unlicensed icons', () => {
   assert.equal(version, rootVersion());
-  assert.equal(icons.length, 152);
+  assert.equal(icons.length, 154);
   assert.equal(getIcon('mada'), undefined);
   assert.equal(getIcon('wasil'), undefined);
 });

@@ -1,23 +1,51 @@
 {
   "name": "@codavaio/payment-icons",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Payment-method icons for Yemen and the Arab region (banks, wallets, remittance networks, cards) with Arabic and English names.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
   "author": "Codava (https://codava.io)",
   "homepage": "https://github.com/codavaio/payment-icons#readme",
-  "repository": { "type": "git", "url": "git+https://github.com/codavaio/payment-icons.git", "directory": "packages/core" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codavaio/payment-icons.git",
+    "directory": "packages/core"
+  },
   "bugs": "https://github.com/codavaio/payment-icons/issues",
-  "keywords": ["icons", "payment-icons", "payment-methods", "yemen", "wallets", "banks", "arabic", "svg", "webp"],
+  "keywords": [
+    "icons",
+    "payment-icons",
+    "payment-methods",
+    "yemen",
+    "wallets",
+    "banks",
+    "arabic",
+    "svg",
+    "webp"
+  ],
   "sideEffects": false,
   "main": "./index.js",
   "types": "./index.d.ts",
   "exports": {
-    ".": { "types": "./index.d.ts", "default": "./index.js" },
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
     "./catalog.json": "./catalog.json",
     "./sprite.svg": "./sprite.svg",
     "./icons/*": "./icons/*",
     "./package.json": "./package.json"
   },
-  "files": ["index.js", "index.d.ts", "catalog.js", "catalog.json", "names.d.ts", "sprite.svg", "icons", "LICENSE", "TRADEMARKS.md", "NOTICE"]
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "catalog.js",
+    "catalog.json",
+    "names.d.ts",
+    "sprite.svg",
+    "icons",
+    "LICENSE",
+    "TRADEMARKS.md",
+    "NOTICE"
+  ]
 }

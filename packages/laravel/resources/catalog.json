@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "icons": [
     {
       "slug": "aden-cash",
@@ -242,6 +242,36 @@
         "ar": []
       },
       "trademark": true
+    },
+    {
+      "slug": "karam",
+      "name": {
+        "en": "Karam",
+        "ar": "كرم"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/karam",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [
+        "karm"
+      ],
+      "keywords": {
+        "en": [
+          "karam wallet",
+          "karm",
+          "karm-w"
+        ],
+        "ar": [
+          "محفظة كرم"
+        ]
+      },
+      "trademark": false
     },
     {
       "slug": "m-floos",
@@ -2558,6 +2588,35 @@
         "ar": []
       },
       "trademark": true
+    },
+    {
+      "slug": "rts",
+      "name": {
+        "en": "RTS",
+        "ar": "آر تي إس"
+      },
+      "region": "yemen",
+      "category": "gateways-and-switches",
+      "path": "yemen/gateways-and-switches/rts",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [
+          "tharwatt",
+          "link api gateway",
+          "payment gateway"
+        ],
+        "ar": [
+          "ثروات",
+          "بوابة دفع"
+        ]
+      },
+      "trademark": false
     },
     {
       "slug": "wenet",
