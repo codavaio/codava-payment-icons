@@ -1,6 +1,8 @@
 export const messages = {
   ar: {
     title: 'أيقونات الدفع من كودافا',
+    titleHeading: 'أيقونات الدفع من {brand}',
+    brand: 'كودافا',
     pageTitle: 'أيقونات الدفع من كودافا: شعارات البنوك والمحافظ الإلكترونية وشبكات الحوالات في اليمن (SVG وWebP وPNG)',
     metaDescription: 'مكتبة مجانية مفتوحة المصدر لشعارات طرق الدفع في اليمن: البنوك وتطبيقاتها، والمحافظ الإلكترونية مثل جيب وفلوسك وجوالي وون كاش، وشبكات الحوالات، والبطاقات الدولية، بأسماء عربية وإنجليزية وبصيغ SVG وWebP وPNG.',
     installTitle: 'طريقة الاستخدام',
@@ -28,7 +30,7 @@ export const messages = {
     faqSourceQ: 'هل الشعارات رسمية؟',
     faqSourceA: 'لكل أيقونة مصدر موثق وتاريخ تحقق. ويمكن لأصحاب العلامات إرسال شعار رسمي أو طلب تصحيح أو حذف.',
     skip: 'انتقل إلى الأيقونات',
-    tagline: 'أيقونات لطرق الدفع في اليمن والمنطقة العربية: البنوك والمحافظ وشبكات الحوالات والبطاقات، بأسماء عربية وإنجليزية ومقاس موحد.',
+    tagline: 'أيقونات لطرق الدفع في اليمن والمنطقة العربية: البنوك والمحافظ وشبكات الحوالات والبطاقات، بأسماء عربية وإنجليزية بمقاسات وصيغ متعددة',
     stats: '{count} أيقونة · الإصدار {version}',
     search: 'ابحث: جيب، كريمي، Visa…',
     searchLabel: 'بحث',
@@ -71,6 +73,8 @@ export const messages = {
   },
   en: {
     title: 'Codava Payment Icons',
+    titleHeading: '{brand} Payment Icons',
+    brand: 'Codava',
     pageTitle: 'Codava Payment Icons: Yemen bank, e-wallet and remittance logos (SVG, WebP, PNG)',
     metaDescription: 'Free, open-source logos for payment methods in Yemen: banks and bank apps, e-wallets such as Jaib, Floosak, Jawali and ONE Cash, remittance networks and international cards, with Arabic and English names in SVG, WebP and PNG.',
     installTitle: 'How to use',

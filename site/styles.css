@@ -27,6 +27,8 @@ code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospac
 .hero { background: var(--navy); color: #fff; padding: 40px max(20px, 5vw) 36px; }
 .hero-inner { max-width: 1280px; margin: 0 auto; display: flex; gap: 24px; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; }
 .hero h1 { margin: 0 0 8px; font-size: clamp(24px, 3.2vw, 34px); line-height: 1.25; }
+.hero h1 a { color: inherit; text-decoration: underline; text-decoration-color: var(--blue); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.hero h1 a:hover { color: #9db4ff; }
 .tagline { margin: 0; color: #c4cfe3; max-width: 760px; }
 .stats { margin: 10px 0 0; color: #8fa0bf; font-size: 14px; }
 .hero-links { display: flex; gap: 8px; flex-wrap: wrap; }

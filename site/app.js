@@ -46,6 +46,8 @@ function applyLocale() {
   document.documentElement.lang = state.locale;
   document.documentElement.dir = state.locale === 'ar' ? 'rtl' : 'ltr';
   document.title = t('pageTitle');
+  const [before, after] = t('titleHeading', { brand: '\u0000' }).split('\u0000');
+  $('#title').replaceChildren(before, el('a', { href: 'https://codava.io', text: t('brand') }), after ?? '');
   document.querySelector('meta[name="description"]').content = t('metaDescription');
   for (const node of document.querySelectorAll('[data-i18n]')) {
     const text = t(node.dataset.i18n);
