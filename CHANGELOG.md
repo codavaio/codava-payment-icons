@@ -4,6 +4,11 @@ This project follows [Semantic Versioning](https://semver.org/). Renaming or rem
 slug is a major release, adding icons is a minor release, and artwork or metadata fixes
 are patch releases.
 
+## Unreleased
+
+- Add `karam` (Karam wallet) and `rts` (RTS gateway by Tharwatt) to Yemen. Both are neutral
+  placeholder tiles until an official logo is published.
+
 ## 1.0.0
 
 First public release.

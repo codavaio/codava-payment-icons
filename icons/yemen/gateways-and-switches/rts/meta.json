@@ -1,0 +1,32 @@
+{
+  "slug": "rts",
+  "name": {
+    "en": "RTS",
+    "ar": "آر تي إس"
+  },
+  "region": "yemen",
+  "category": "gateways-and-switches",
+  "owner": "Tharwatt",
+  "status": "active",
+  "trademark": false,
+  "artwork_license": "MIT",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "codava-placeholder",
+    "page": null,
+    "image": null,
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-12-13"
+  },
+  "backplate": null,
+  "added_in": "1.1.0",
+  "keywords": {
+    "en": ["tharwatt", "link api gateway", "payment gateway"],
+    "ar": ["ثروات", "بوابة دفع"]
+  },
+  "note": "Placeholder: a neutral Codava name tile, not the brand's logo. The operator's site (https://www.tharwatt.com/) shows the Tharwatt company logo but no RTS product mark; replace it when an official RTS logo is published."
+}

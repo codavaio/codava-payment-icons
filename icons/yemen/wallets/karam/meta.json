@@ -1,0 +1,35 @@
+{
+  "slug": "karam",
+  "name": {
+    "en": "Karam",
+    "ar": "كرم"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": null,
+  "status": "active",
+  "trademark": false,
+  "artwork_license": "MIT",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "codava-placeholder",
+    "page": null,
+    "image": null,
+    "original_size": [
+      512,
+      512
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-12-13"
+  },
+  "backplate": null,
+  "added_in": "1.1.0",
+  "aliases": [
+    "karm"
+  ],
+  "keywords": {
+    "en": ["karam wallet", "karm", "karm-w"],
+    "ar": ["محفظة كرم"]
+  },
+  "note": "Placeholder: a neutral Codava name tile, not the brand's logo. No official logo was found on a website, app-store listing or social page; replace it when one is published. Listed in the WeNet switch as KARM / KARAM (BIC KARM-W)."
+}
