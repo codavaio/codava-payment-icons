@@ -196,7 +196,7 @@ export async function writeSiteSeo({ siteDir, iconsDir, icons, taxonomy, version
 
   let html = prerenderText(readFileSync(indexPath, 'utf8'), DEFAULT_LOCALE);
   const [before, after] = t('titleHeading', { brand: '\u0000' }).split('\u0000');
-  html = replaceOnce(html, '<h1 id="title"></h1>', `<h1 id="title">${esc(before)}<a href="https://codava.io">${esc(t('brand'))}</a>${esc(after ?? '')}</h1>`);
+  html = replaceOnce(html, '<h1 id="title"></h1>', `<h1 id="title">${esc(before)}<a href="https://codava.io" target="_blank" rel="noopener">${esc(t('brand'))}</a>${esc(after ?? '')}</h1>`);
   html = replaceOnce(html, '<title></title>', `<title>${esc(t('pageTitle'))}</title>`);
   html = replaceOnce(html, '<meta name="description" content="">', `<meta name="description" content="${esc(t('metaDescription'))}">`);
   html = replaceOnce(html, '</head>', `${headTags({ icons, version, cdn })}</head>`);
