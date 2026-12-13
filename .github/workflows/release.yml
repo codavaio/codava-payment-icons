@@ -25,7 +25,16 @@ jobs:
       - run: npm run build
       - run: npm test
       - name: Publish to npm
-        run: npm publish --workspaces --access public --provenance
+        run: |
+          for dir in packages/core packages/vue packages/react; do
+            name=$(node -p "require('./$dir/package.json').name")
+            version=$(node -p "require('./$dir/package.json').version")
+            if npm view "$name@$version" version >/dev/null 2>&1; then
+              echo "$name@$version is already on npm"
+            else
+              npm publish "./$dir" --access public --provenance
+            fi
+          done
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
       - name: Upload icons to cdn.codava.io
