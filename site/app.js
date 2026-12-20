@@ -56,6 +56,7 @@ function applyLocale() {
   }
   for (const node of document.querySelectorAll('[data-i18n-placeholder]')) node.placeholder = t(node.dataset.i18nPlaceholder);
   for (const node of document.querySelectorAll('[data-i18n-label]')) node.setAttribute('aria-label', t(node.dataset.i18nLabel));
+  for (const node of document.querySelectorAll('[data-i18n-alt]')) node.alt = t(node.dataset.i18nAlt);
   $('#stats').textContent = t('stats', { count: catalog.icons.length, version: catalog.version });
   for (const box of document.querySelectorAll('.install .code')) {
     box.querySelector('.code-bar')?.remove();

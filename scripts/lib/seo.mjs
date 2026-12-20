@@ -23,7 +23,8 @@ function prerenderText(html, locale) {
     .replace(/<([a-z0-9]+)\b([^>]*?)\sdata-i18n="([A-Za-z0-9_]+)"([^>]*)><\/\1>/g,
       (_, tag, before, key, after) => `<${tag}${before} data-i18n="${key}"${after}>${esc(t(key))}</${tag}>`)
     .replace(/\sdata-i18n-placeholder="([A-Za-z0-9_]+)"/g, (m, key) => `${m} placeholder="${esc(t(key))}"`)
-    .replace(/\sdata-i18n-label="([A-Za-z0-9_]+)"/g, (m, key) => `${m} aria-label="${esc(t(key))}"`);
+    .replace(/\sdata-i18n-label="([A-Za-z0-9_]+)"/g, (m, key) => `${m} aria-label="${esc(t(key))}"`)
+    .replace(/\sdata-i18n-alt="([A-Za-z0-9_]+)"/g, (m, key) => `${m} alt="${esc(t(key))}"`);
 }
 
 function prerenderGrid(icons, locale) {

@@ -73,6 +73,8 @@ export const messages = {
     footerContribute: 'ساهم في المكتبة',
     footerBrandOwners: 'لأصحاب العلامات: أرسلوا شعارًا رسميًا أو اطلبوا تصحيحًا أو حذفًا',
     madeBy: 'من تطوير كودافا',
+    adLabel: 'إعلان',
+    adShewalakAlt: 'متجرك مع شِوالك بدون اشتراك شهري. أنشئ متجرك',
   },
   en: {
     title: 'Codava Payment Icons',
@@ -148,6 +150,8 @@ export const messages = {
     footerContribute: 'Contribute: add an icon or improve an existing one',
     footerBrandOwners: 'Brand owners: send official artwork, or ask for a correction or removal',
     madeBy: 'Made by Codava',
+    adLabel: 'Advertisement',
+    adShewalakAlt: 'Your store with Shewalak, no monthly subscription. Create your store',
   },
 };
 
