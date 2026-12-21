@@ -113,9 +113,9 @@ function render() {
   $('#grid').replaceChildren(...list.map((icon) =>
     el('li', {}, el('button', { type: 'button', class: 'card', onclick: () => openDetail(icon) }, [
       el('span', { class: 'art' }, el('img', {
-        src: `icons/${file(icon, 'webp', 128)}`,
+        loading: 'lazy', decoding: 'async', alt: '', width: 96, height: 96,
         srcset: `icons/${file(icon, 'webp', 128)} 1x, icons/${file(icon, 'webp', 256)} 2x`,
-        alt: '', width: 96, height: 96, loading: 'lazy', decoding: 'async',
+        src: `icons/${file(icon, 'webp', 128)}`,
       })),
       el('span', { class: 'name', text: label(icon.name) }),
       el('span', { class: 'name-alt', lang: other, dir: other === 'ar' ? 'rtl' : 'ltr', text: icon.name[other] }),
