@@ -51,10 +51,12 @@ Commit `packages/laravel/resources/catalog.json` when it changes; CI checks it i
 
 1. `node scripts/set-version.mjs 1.1.0`, then `npm install` and `npm run build`.
 2. Add a `## 1.1.0` section to `CHANGELOG.md`.
-3. Commit, tag `v1.1.0` and push the tag. The release workflow publishes the npm packages and
-   creates the GitHub release; jsDelivr serves the icons from the npm package.
+3. Commit, tag `v1.1.0` and push the tag. The release workflow stages the npm packages and
+   creates the GitHub release.
+4. Approve each staged package with 2FA: `npm stage list <package>`, then
+   `npm stage approve <stage-id>`. jsDelivr serves the icons once the core package is approved.
 
-The release workflow runs in the `release` environment and publishes with npm trusted publishing:
+The release workflow runs in the `release` environment and stages packages with npm trusted publishing:
 each package lists `codavaio/codava-payment-icons`, workflow `release.yml`, environment `release`
 as its trusted publisher on npmjs.com, so no npm token is stored in GitHub.
 

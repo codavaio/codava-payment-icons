@@ -26,7 +26,7 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm test
-      - name: Publish to npm
+      - name: Stage on npm for maintainer approval
         run: |
           for dir in packages/core packages/vue packages/react; do
             name=$(node -p "require('./$dir/package.json').name")
@@ -34,7 +34,7 @@ jobs:
             if npm view "$name@$version" version >/dev/null 2>&1; then
               echo "$name@$version is already on npm"
             else
-              npm publish "./$dir" --access public --provenance
+              (cd "$dir" && npm stage publish --access public --provenance)
             fi
           done
       - name: Release notes from CHANGELOG.md
