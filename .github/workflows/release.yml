@@ -28,15 +28,27 @@ jobs:
       - run: npm test
       - name: Stage on npm for maintainer approval
         run: |
+          set -o pipefail
           for dir in packages/core packages/vue packages/react; do
             name=$(node -p "require('./$dir/package.json').name")
             version=$(node -p "require('./$dir/package.json').version")
             if npm view "$name@$version" version >/dev/null 2>&1; then
               echo "$name@$version is already on npm"
             else
-              (cd "$dir" && npm stage publish --access public --provenance)
+              (cd "$dir" && npm stage publish --access public --provenance) 2>&1 | tee stage.log
+              id=$(grep -o 'staged with id [0-9a-f-]*' stage.log | awk '{print $4}')
+              echo "- \`$name@$version\`: \`npm stage approve $id\`" >> approvals.md
             fi
           done
+          if [ -f approvals.md ]; then
+            {
+              echo "### Approve the staged npm packages"
+              echo
+              echo "Run \`npm login\` if needed, then:"
+              echo
+              cat approvals.md
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Release notes from CHANGELOG.md
         run: |
           version="${GITHUB_REF_NAME#v}"

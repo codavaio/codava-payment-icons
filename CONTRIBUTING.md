@@ -49,16 +49,49 @@ Commit `packages/laravel/resources/catalog.json` when it changes; CI checks it i
 
 ## Releases (maintainers)
 
-1. `node scripts/set-version.mjs 1.1.0`, then `npm install` and `npm run build`.
-2. Add a `## 1.1.0` section to `CHANGELOG.md`.
-3. Commit, tag `v1.1.0` and push the tag. The release workflow stages the npm packages and
-   creates the GitHub release.
-4. Approve each staged package with 2FA: `npm stage list <package>`, then
-   `npm stage approve <stage-id>`. jsDelivr serves the icons once the core package is approved.
+Releases are published to npm by GitHub Actions, never from a local machine. The packages are
+large (about 25 MB for the core package), so a local `npm publish` is slow and can fail on a weak
+connection; GitHub uploads them in seconds.
 
-The release workflow runs in the `release` environment and stages packages with npm trusted publishing:
-each package lists `codavaio/codava-payment-icons`, workflow `release.yml`, environment `release`
-as its trusted publisher on npmjs.com, so no npm token is stored in GitHub.
+1. `npm run set-version -- 1.3.0`, then `npm install` and `npm run build`.
+2. Add a `## 1.3.0` section to `CHANGELOG.md`; it becomes the GitHub release notes.
+3. Run `npm run validate` and `npm test`, commit, push `main`, then tag and push the tag:
+   `git tag v1.3.0 && git push origin v1.3.0`.
+4. The release workflow builds, tests, **stages** the three npm packages and creates the GitHub
+   release. Staged versions are uploaded but not public yet.
+5. Approve each staged package with your security key. The workflow run's summary page lists the
+   exact commands; `npm stage list <package>` shows them too:
+
+   ```sh
+   npm login                       # only when the saved login has expired (E401)
+   npm stage approve <stage-id>    # once per package: core, vue, react
+   ```
+
+   The npm website can take a few minutes to show the new version of the core package.
+6. Refresh jsDelivr so `@1` links serve the new files at once, passing the slugs that were added
+   or changed: `npm run purge-cdn -- fad-wallet kuraimi-haseb`. Without slugs it refreshes only
+   the catalog files.
+
+The workflow publishes with npm trusted publishing, so no npm token is stored in GitHub. On
+npmjs.com, each package (`@codavaio/codava-payment-icons`, `-vue`, `-react`) has this trusted
+publisher under Settings → Trusted Publisher:
+
+| Field | Value |
+| --- | --- |
+| Provider | GitHub Actions |
+| Organization or user | `codavaio` |
+| Repository | `codava-payment-icons` |
+| Workflow filename | `release.yml` |
+| Environment | `release` |
+| Allow npm publish | unchecked, so every version waits for a human approval |
+
+Publishing access is "Require two-factor authentication and disallow tokens". A new package
+needs the same trusted publisher before the workflow can stage it.
+
+If the workflow fails before staging, fix the cause on `main`, then move the tag to the fixed
+commit with `git tag -f v1.3.0 && git push -f origin v1.3.0`. Only do this while the version is
+not on npm; once a version is approved it cannot be published again, so release the next patch
+instead.
 
 To honour a removal request, release a patch without the icon; `@1` URLs drop it once jsDelivr
 picks up the release. Older exact versions stay on npm; ask npm support and jsDelivr to remove

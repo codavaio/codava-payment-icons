@@ -17,4 +17,4 @@ for (const file of ['package.json', 'packages/core/package.json', 'packages/vue/
   if (pkg.dependencies?.['@codavaio/codava-payment-icons']) pkg.dependencies['@codavaio/codava-payment-icons'] = range;
   writeFileSync(path, `${JSON.stringify(pkg, null, 2)}\n`);
 }
-console.log(`Set version ${version}. Run npm install, npm run build, update CHANGELOG.md, then tag v${version}.`);
+console.log(`Set version ${version}. Run npm install, npm run build, update CHANGELOG.md, then tag v${version}; see "Releases" in CONTRIBUTING.md.`);

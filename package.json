@@ -19,7 +19,8 @@
     "test": "node --test 'tests/**/*.test.mjs'",
     "contact-sheet": "node scripts/contact-sheet.mjs",
     "set-version": "node scripts/set-version.mjs",
-    "serve": "node scripts/serve.mjs"
+    "serve": "node scripts/serve.mjs",
+    "purge-cdn": "node scripts/purge-cdn.mjs"
   },
   "devDependencies": {
     "ajv": "^8.17.1",
