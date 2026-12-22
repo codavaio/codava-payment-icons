@@ -54,7 +54,9 @@ Commit `packages/laravel/resources/catalog.json` when it changes; CI checks it i
 3. Commit, tag `v1.1.0` and push the tag. The release workflow publishes the npm packages and
    creates the GitHub release; jsDelivr serves the icons from the npm package.
 
-The release workflow runs in the `release` environment and needs the secret `NPM_TOKEN`.
+The release workflow runs in the `release` environment and publishes with npm trusted publishing:
+each package lists `codavaio/codava-payment-icons`, workflow `release.yml`, environment `release`
+as its trusted publisher on npmjs.com, so no npm token is stored in GitHub.
 
 To honour a removal request, release a patch without the icon; `@1` URLs drop it once jsDelivr
 picks up the release. Older exact versions stay on npm; ask npm support and jsDelivr to remove
