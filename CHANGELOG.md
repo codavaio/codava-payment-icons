@@ -4,6 +4,13 @@ This project follows [Semantic Versioning](https://semver.org/). Renaming or rem
 slug is a major release, adding icons is a minor release, and artwork or metadata fixes
 are patch releases.
 
+## 1.2.2
+
+- PNG and WebP files of 55 icons now have a transparent background. White backgrounds, white
+  frames and light app tiles were removed, and white inside the logos (letter counters, circles,
+  shapes) is transparent too. Logos keep their size and are only re-centred.
+- The UnionPay, PayPal and Alipay SVGs no longer draw a white rectangle behind the logo.
+
 ## 1.2.1
 
 - Remove `aden-bank-mobile` (بنك عدن موبايل): it duplicated `aden-bank`, now Aden Islamic Bank
