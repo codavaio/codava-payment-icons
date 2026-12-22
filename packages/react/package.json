@@ -1,6 +1,6 @@
 {
   "name": "@codavaio/codava-payment-icons-react",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "React component for Yemeni payment icons: Yemen bank, e-wallet, remittance and card logos with Arabic and English alt text, RTL-ready.",
   "type": "module",
   "license": "MIT",

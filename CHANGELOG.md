@@ -4,6 +4,13 @@ This project follows [Semantic Versioning](https://semver.org/). Renaming or rem
 slug is a major release, adding icons is a minor release, and artwork or metadata fixes
 are patch releases.
 
+## 1.2.1
+
+- Remove `aden-bank-mobile` (بنك عدن موبايل): it duplicated `aden-bank`, now Aden Islamic Bank
+  (بنك عدن الإسلامي). The slug stays as an alias, so `iconUrl('aden-bank-mobile')` and the
+  components return the `aden-bank` icon; direct file links to `bank-apps/aden-bank-mobile` stop
+  working in this version.
+
 ## 1.2.0
 
 - Add `fad-wallet` (Fad Wallet, محفظة فاد) by First Aden Islamic Bank and `kuraimi-haseb`

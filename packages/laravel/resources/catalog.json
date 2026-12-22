@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "icons": [
     {
       "slug": "aden-cash",
@@ -652,7 +652,8 @@
       "status": "active",
       "replaced_by": null,
       "aliases": [
-        "aden-islamic-bank"
+        "aden-islamic-bank",
+        "aden-bank-mobile"
       ],
       "keywords": {
         "en": [
@@ -1406,28 +1407,6 @@
       "region": "yemen",
       "category": "banks",
       "path": "yemen/banks/yemen-kuwait-islamic-bank",
-      "formats": [
-        "webp",
-        "png"
-      ],
-      "status": "active",
-      "replaced_by": null,
-      "aliases": [],
-      "keywords": {
-        "en": [],
-        "ar": []
-      },
-      "trademark": true
-    },
-    {
-      "slug": "aden-bank-mobile",
-      "name": {
-        "en": "Aden Bank Mobile",
-        "ar": "بنك عدن موبايل"
-      },
-      "region": "yemen",
-      "category": "bank-apps",
-      "path": "yemen/bank-apps/aden-bank-mobile",
       "formats": [
         "webp",
         "png"
