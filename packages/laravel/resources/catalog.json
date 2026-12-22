@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
+  "version": "1.2.0",
   "icons": [
     {
       "slug": "aden-cash",
@@ -114,8 +114,8 @@
     {
       "slug": "dafaa",
       "name": {
-        "en": "Dafaa",
-        "ar": "دفع"
+        "en": "Dafaa Wallet",
+        "ar": "محفظة دفع"
       },
       "region": "yemen",
       "category": "wallets",
@@ -128,8 +128,13 @@
       "replaced_by": null,
       "aliases": [],
       "keywords": {
-        "en": [],
-        "ar": []
+        "en": [
+          "dafaa",
+          "e-dafaa"
+        ],
+        "ar": [
+          "دفع"
+        ]
       },
       "trademark": true
     },
@@ -152,6 +157,34 @@
       "keywords": {
         "en": [],
         "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "fad-wallet",
+      "name": {
+        "en": "Fad Wallet",
+        "ar": "محفظة فاد"
+      },
+      "region": "yemen",
+      "category": "wallets",
+      "path": "yemen/wallets/fad-wallet",
+      "formats": [
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [
+          "fad",
+          "first aden wallet"
+        ],
+        "ar": [
+          "فاد",
+          "محفظة بنك عدن الأول"
+        ]
       },
       "trademark": true
     },
@@ -271,7 +304,7 @@
           "محفظة كرم"
         ]
       },
-      "trademark": false
+      "trademark": true
     },
     {
       "slug": "m-floos",
@@ -606,23 +639,30 @@
     {
       "slug": "aden-bank",
       "name": {
-        "en": "Aden Bank",
-        "ar": "بنك عدن"
+        "en": "Aden Islamic Bank",
+        "ar": "بنك عدن الإسلامي"
       },
       "region": "yemen",
       "category": "banks",
       "path": "yemen/banks/aden-bank",
       "formats": [
-        "svg",
         "webp",
         "png"
       ],
       "status": "active",
       "replaced_by": null,
-      "aliases": [],
+      "aliases": [
+        "aden-islamic-bank"
+      ],
       "keywords": {
-        "en": [],
-        "ar": []
+        "en": [
+          "aden bank",
+          "aden islamic bank for microfinance"
+        ],
+        "ar": [
+          "بنك عدن",
+          "بنك عدن الإسلامي للتمويل الأصغر"
+        ]
       },
       "trademark": true
     },
@@ -2454,6 +2494,36 @@
       "keywords": {
         "en": [],
         "ar": []
+      },
+      "trademark": true
+    },
+    {
+      "slug": "kuraimi-haseb",
+      "name": {
+        "en": "Kuraimi Haseb",
+        "ar": "كريمي - حاسب"
+      },
+      "region": "yemen",
+      "category": "merchant-apps",
+      "path": "yemen/merchant-apps/kuraimi-haseb",
+      "formats": [
+        "svg",
+        "webp",
+        "png"
+      ],
+      "status": "active",
+      "replaced_by": null,
+      "aliases": [],
+      "keywords": {
+        "en": [
+          "haseb",
+          "kuraimi"
+        ],
+        "ar": [
+          "حاسب",
+          "الكريمي",
+          "كريمي حاسب"
+        ]
       },
       "trademark": true
     },

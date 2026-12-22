@@ -1,0 +1,39 @@
+{
+  "slug": "kuraimi-haseb",
+  "name": {
+    "en": "Kuraimi Haseb",
+    "ar": "كريمي - حاسب"
+  },
+  "region": "yemen",
+  "category": "merchant-apps",
+  "owner": "Al Kuraimi Islamic Microfinance Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "maintainer-supplied",
+    "page": null,
+    "image": null,
+    "original_size": [
+      400,
+      400
+    ],
+    "resolution": "native-vector",
+    "checked_on": "2026-12-23"
+  },
+  "backplate": null,
+  "added_in": "1.2.0",
+  "keywords": {
+    "en": [
+      "haseb",
+      "kuraimi"
+    ],
+    "ar": [
+      "حاسب",
+      "الكريمي",
+      "كريمي حاسب"
+    ]
+  },
+  "note": "Vector logo supplied by the maintainer; only the canvas was changed."
+}

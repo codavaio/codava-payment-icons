@@ -10,7 +10,7 @@ same 512 × 512 canvas, so a row of logos lines up without hand-tuning.
 
 | Region | Icons |
 | --- | --- |
-| Yemen: banks, bank apps, wallets, remittance networks, gateways, payment services | 120 |
+| Yemen: banks, bank apps, wallets, remittance networks, gateways, payment services | 122 |
 | International: card brands, wallets and transfers | 21 |
 | Generic methods: cash, bank transfer, cash on delivery, QR, POS… | 13 |
 

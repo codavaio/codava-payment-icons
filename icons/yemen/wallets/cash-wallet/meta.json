@@ -12,16 +12,17 @@
   "artwork_license": "owner-reserved",
   "verified_by_owner": false,
   "source": {
-    "kind": "official-app-store",
+    "kind": "maintainer-supplied",
     "page": "https://play.google.com/store/apps/details?id=com.tamkeen.sms&hl=en&gl=YE",
-    "image": "https://play-lh.googleusercontent.com/LBwsOq-GgfY3s7HQhhBp6P6JgD2JXO0vbvBR6p1KsKCKRGItCGJ0egKH9FWanbD4FLjtk4QxUqhtqett67F8goU=s512",
+    "image": null,
     "original_size": [
-      512,
-      512
+      913,
+      1225
     ],
     "resolution": "raster-source",
-    "checked_on": "2026-11-24"
+    "checked_on": "2026-12-23"
   },
   "backplate": null,
-  "added_in": "1.0.0"
+  "added_in": "1.0.0",
+  "note": "Logo supplied by the maintainer; the portrait artwork is kept whole inside the square."
 }

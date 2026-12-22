@@ -1,8 +1,8 @@
 {
   "slug": "aden-bank",
   "name": {
-    "en": "Aden Bank",
-    "ar": "بنك عدن"
+    "en": "Aden Islamic Bank",
+    "ar": "بنك عدن الإسلامي"
   },
   "region": "yemen",
   "category": "banks",
@@ -12,16 +12,30 @@
   "artwork_license": "owner-reserved",
   "verified_by_owner": false,
   "source": {
-    "kind": "official-website",
+    "kind": "maintainer-supplied",
     "page": "https://www.adenbank.com/",
-    "image": "https://www.adenbank.com/website/src/assets/images/Logo.svg",
+    "image": null,
     "original_size": [
-      1024,
-      159
+      739,
+      740
     ],
-    "resolution": "native-vector",
-    "checked_on": "2026-11-24"
+    "resolution": "raster-source",
+    "checked_on": "2026-12-23"
   },
-  "backplate": "navy",
-  "added_in": "1.0.0"
+  "backplate": null,
+  "added_in": "1.0.0",
+  "aliases": [
+    "aden-islamic-bank"
+  ],
+  "keywords": {
+    "en": [
+      "aden bank",
+      "aden islamic bank for microfinance"
+    ],
+    "ar": [
+      "بنك عدن",
+      "بنك عدن الإسلامي للتمويل الأصغر"
+    ]
+  },
+  "note": "Logo supplied by the maintainer; the full-bleed square is shown as a rounded tile."
 }

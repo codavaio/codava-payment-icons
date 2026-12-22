@@ -1,0 +1,38 @@
+{
+  "slug": "fad-wallet",
+  "name": {
+    "en": "Fad Wallet",
+    "ar": "محفظة فاد"
+  },
+  "region": "yemen",
+  "category": "wallets",
+  "owner": "First Aden Islamic Bank",
+  "status": "active",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
+  "verified_by_owner": false,
+  "source": {
+    "kind": "maintainer-supplied",
+    "page": null,
+    "image": null,
+    "original_size": [
+      1080,
+      1080
+    ],
+    "resolution": "raster-source",
+    "checked_on": "2026-12-23"
+  },
+  "backplate": null,
+  "added_in": "1.2.0",
+  "keywords": {
+    "en": [
+      "fad",
+      "first aden wallet"
+    ],
+    "ar": [
+      "فاد",
+      "محفظة بنك عدن الأول"
+    ]
+  },
+  "note": "Logo supplied by the maintainer; the white background was removed. Published in the app stores as FAD Wallet by First Aden Islamic Bank."
+}

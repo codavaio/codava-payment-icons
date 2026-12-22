@@ -1,8 +1,8 @@
 {
   "slug": "dafaa",
   "name": {
-    "en": "Dafaa",
-    "ar": "دفع"
+    "en": "Dafaa Wallet",
+    "ar": "محفظة دفع"
   },
   "region": "yemen",
   "category": "wallets",
@@ -23,5 +23,14 @@
     "checked_on": "2026-11-24"
   },
   "backplate": null,
-  "added_in": "1.0.0"
+  "added_in": "1.0.0",
+  "keywords": {
+    "en": [
+      "dafaa",
+      "e-dafaa"
+    ],
+    "ar": [
+      "دفع"
+    ]
+  }
 }

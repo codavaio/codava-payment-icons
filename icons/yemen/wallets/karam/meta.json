@@ -8,19 +8,19 @@
   "category": "wallets",
   "owner": null,
   "status": "active",
-  "trademark": false,
-  "artwork_license": "MIT",
+  "trademark": true,
+  "artwork_license": "owner-reserved",
   "verified_by_owner": false,
   "source": {
-    "kind": "codava-placeholder",
+    "kind": "maintainer-supplied",
     "page": null,
     "image": null,
     "original_size": [
-      512,
-      512
+      640,
+      640
     ],
     "resolution": "raster-source",
-    "checked_on": "2026-12-13"
+    "checked_on": "2026-12-23"
   },
   "backplate": null,
   "added_in": "1.1.0",
@@ -28,8 +28,14 @@
     "karm"
   ],
   "keywords": {
-    "en": ["karam wallet", "karm", "karm-w"],
-    "ar": ["محفظة كرم"]
+    "en": [
+      "karam wallet",
+      "karm",
+      "karm-w"
+    ],
+    "ar": [
+      "محفظة كرم"
+    ]
   },
-  "note": "Placeholder: a neutral Codava name tile, not the brand's logo. No official logo was found on a website, app-store listing or social page; replace it when one is published. Listed in the WeNet switch as KARM / KARAM (BIC KARM-W)."
+  "note": "Logo supplied by the maintainer; the white background was removed. Listed in the WeNet switch as KARM / KARAM (BIC KARM-W)."
 }

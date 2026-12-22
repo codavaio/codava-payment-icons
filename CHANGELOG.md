@@ -4,6 +4,16 @@ This project follows [Semantic Versioning](https://semver.org/). Renaming or rem
 slug is a major release, adding icons is a minor release, and artwork or metadata fixes
 are patch releases.
 
+## 1.2.0
+
+- Add `fad-wallet` (Fad Wallet, محفظة فاد) by First Aden Islamic Bank and `kuraimi-haseb`
+  (Kuraimi Haseb, كريمي - حاسب) with an SVG from its vector logo.
+- `aden-bank` is now Aden Islamic Bank (بنك عدن الإسلامي) with its current logo. The new logo is a
+  raster file, so `aden-bank` no longer ships an SVG; `format: 'svg'` falls back to WebP.
+- `karam` shows the Karam wallet logo in place of the placeholder tile.
+- `cash-wallet` shows the current Cash logo.
+- `dafaa` is now named Dafaa Wallet (محفظة دفع).
+
 ## 1.1.1
 
 - `rts` now shows the RTS logo (Revolution of Technical Solutions) in place of the placeholder tile.
